@@ -506,7 +506,7 @@
         }
       ],
       "weather": {
-        "air_temp": 14.0,
+        "air_temp": 13.0,
         "wind_speed": 2.0,
         "wind_direction": null,
         "water_temp": 17.0,
@@ -6994,7 +6994,8 @@
           "national_win_rate_rank": 2,
           "local_win_rate_rank": 3,
           "motor_top2_rate_rank": 2,
-          "exhibition_time_rank": 4
+          "exhibition_time_rank": 4,
+          "finish_position": 3
         },
         {
           "no": 2,
@@ -7076,7 +7077,8 @@
           "national_win_rate_rank": 6,
           "local_win_rate_rank": 6,
           "motor_top2_rate_rank": 3,
-          "exhibition_time_rank": 5
+          "exhibition_time_rank": 5,
+          "finish_position": 6
         },
         {
           "no": 3,
@@ -7158,7 +7160,8 @@
           "national_win_rate_rank": 3,
           "local_win_rate_rank": 2,
           "motor_top2_rate_rank": 4,
-          "exhibition_time_rank": 3
+          "exhibition_time_rank": 3,
+          "finish_position": 5
         },
         {
           "no": 4,
@@ -7240,7 +7243,8 @@
           "national_win_rate_rank": 4,
           "local_win_rate_rank": 4,
           "motor_top2_rate_rank": 1,
-          "exhibition_time_rank": 2
+          "exhibition_time_rank": 2,
+          "finish_position": 1
         },
         {
           "no": 5,
@@ -7322,7 +7326,8 @@
           "national_win_rate_rank": 1,
           "local_win_rate_rank": 1,
           "motor_top2_rate_rank": 6,
-          "exhibition_time_rank": 1
+          "exhibition_time_rank": 1,
+          "finish_position": 4
         },
         {
           "no": 6,
@@ -7404,7 +7409,8 @@
           "national_win_rate_rank": 5,
           "local_win_rate_rank": 5,
           "motor_top2_rate_rank": 5,
-          "exhibition_time_rank": 6
+          "exhibition_time_rank": 6,
+          "finish_position": 2
         }
       ],
       "weather": {
@@ -7416,8 +7422,88 @@
         "weather": "晴"
       },
       "result": {
-        "status": "not_available",
-        "_raw_finish_rows": []
+        "status": "available",
+        "finish_order": [
+          4,
+          6,
+          1,
+          5,
+          3,
+          2
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "6"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "2"
+          }
+        ],
+        "winning_technique": "まくり",
+        "payouts": {
+          "3連単": {
+            "combination": "4-6-1",
+            "amount": 59310
+          },
+          "3連複": {
+            "combination": "1=4=6",
+            "amount": 3000
+          },
+          "2連単": {
+            "combination": "4-6",
+            "amount": 15350
+          },
+          "2連複": {
+            "combination": "4=6",
+            "amount": 14670
+          },
+          "拡連複": [
+            {
+              "combination": "4=6",
+              "amount": 900
+            },
+            {
+              "combination": "1=4",
+              "amount": 180
+            },
+            {
+              "combination": "1=6",
+              "amount": 820
+            }
+          ],
+          "単勝": {
+            "combination": "4",
+            "amount": 800
+          },
+          "複勝": [
+            {
+              "combination": "4",
+              "amount": 460
+            },
+            {
+              "combination": "6",
+              "amount": 2980
+            }
+          ]
+        }
       },
       "race_id": "20261216_22_12",
       "tide": {
@@ -7454,7 +7540,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-16T07:26:42",
+  "updated_at": "2026-12-16T22:40:06",
   "data_contract": {
     "stable": "race_card",
     "realtime": "before_info",
