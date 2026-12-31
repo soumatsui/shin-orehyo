@@ -1,0 +1,7502 @@
+{
+  "schema_version": 3,
+  "date": "20261231",
+  "stadium_code": "14",
+  "races": [
+    {
+      "race_no": 1,
+      "racers": [
+        {
+          "no": 1,
+          "name": "丸尾 義孝",
+          "class": "A1",
+          "racer_no": 3333,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 6.0,
+            "top2_rate": 45.26,
+            "top3_rate": 65.69
+          },
+          "local": {
+            "win_rate": 6.61,
+            "top2_rate": 48.7,
+            "top3_rate": 70.78
+          },
+          "motor": {
+            "no": 55,
+            "top2_rate": 39.73,
+            "top3_rate": 58.22
+          },
+          "boat": {
+            "no": 64,
+            "top2_rate": 32.67,
+            "top3_rate": 47.33
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "3333 / A1 丸尾 義孝 徳島/徳島 58歳/52.0kg",
+            "F0 L0 0.15",
+            "6.00 45.26 65.69",
+            "6.61 48.70 70.78",
+            "55 39.73 58.22",
+            "64 32.67 47.33",
+            "",
+            "5",
+            "",
+            "4",
+            "12",
+            "6",
+            "10",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "11R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.7,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.03,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 1,
+          "finish_position": 1
+        },
+        {
+          "no": 2,
+          "name": "中村 将隆",
+          "class": "B1",
+          "racer_no": 4982,
+          "weight": 55.4,
+          "national": {
+            "win_rate": 4.93,
+            "top2_rate": 30.68,
+            "top3_rate": 47.73
+          },
+          "local": {
+            "win_rate": 0.0,
+            "top2_rate": 0.0,
+            "top3_rate": 0.0
+          },
+          "motor": {
+            "no": 68,
+            "top2_rate": 34.67,
+            "top3_rate": 46.0
+          },
+          "boat": {
+            "no": 11,
+            "top2_rate": 38.0,
+            "top3_rate": 56.0
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "4982 / B1 中村 将隆 兵庫/兵庫 30歳/55.4kg",
+            "F0 L0 0.15",
+            "4.93 30.68 47.73",
+            "0.00 0.00 0.00",
+            "68 34.67 46.00",
+            "11 38.00 56.00",
+            "",
+            "7",
+            "",
+            "1",
+            "9",
+            "6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "9R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 55.4,
+            "adjust_weight": null,
+            "exhibition_time": 6.8,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.14,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 5,
+          "finish_position": 4
+        },
+        {
+          "no": 3,
+          "name": "佐藤 駿介",
+          "class": "B1",
+          "racer_no": 4846,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 3.75,
+            "top2_rate": 22.43,
+            "top3_rate": 31.78
+          },
+          "local": {
+            "win_rate": 4.27,
+            "top2_rate": 15.38,
+            "top3_rate": 38.46
+          },
+          "motor": {
+            "no": 14,
+            "top2_rate": 38.31,
+            "top3_rate": 52.6
+          },
+          "boat": {
+            "no": 10,
+            "top2_rate": 44.74,
+            "top3_rate": 63.16
+          },
+          "avg_st": 0.17,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "4846 / B1 佐藤 駿介 山口/山口 33歳/52.0kg",
+            "F0 L0 0.17",
+            "3.75 22.43 31.78",
+            "4.27 15.38 38.46",
+            "14 38.31 52.60",
+            "10 44.74 63.16",
+            "",
+            "1",
+            "9",
+            "8",
+            "",
+            "2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "7R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.81,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.09,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 6,
+          "finish_position": 3
+        },
+        {
+          "no": 4,
+          "name": "川田 正人",
+          "class": "B1",
+          "racer_no": 4116,
+          "weight": 51.5,
+          "national": {
+            "win_rate": 4.54,
+            "top2_rate": 22.45,
+            "top3_rate": 40.82
+          },
+          "local": {
+            "win_rate": 5.12,
+            "top2_rate": 30.09,
+            "top3_rate": 50.44
+          },
+          "motor": {
+            "no": 15,
+            "top2_rate": 44.37,
+            "top3_rate": 62.25
+          },
+          "boat": {
+            "no": 37,
+            "top2_rate": 31.33,
+            "top3_rate": 46.67
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "4116 / B1 川田 正人 徳島/徳島 45歳/51.5kg",
+            "F0 L0 0.18",
+            "4.54 22.45 40.82",
+            "5.12 30.09 50.44",
+            "15 44.37 62.25",
+            "37 31.33 46.67",
+            "",
+            "1",
+            "6",
+            "11",
+            "",
+            "3",
+            "7",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "10R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 51.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.79,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.03,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 4,
+          "finish_position": 2
+        },
+        {
+          "no": 5,
+          "name": "高橋 嗣穏",
+          "class": "B2",
+          "racer_no": 5423,
+          "weight": 51.0,
+          "national": {
+            "win_rate": 1.29,
+            "top2_rate": 0.0,
+            "top3_rate": 0.0
+          },
+          "local": {
+            "win_rate": 1.21,
+            "top2_rate": 0.0,
+            "top3_rate": 0.0
+          },
+          "motor": {
+            "no": 52,
+            "top2_rate": 36.62,
+            "top3_rate": 50.0
+          },
+          "boat": {
+            "no": 26,
+            "top2_rate": 35.33,
+            "top3_rate": 56.67
+          },
+          "avg_st": 0.22,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "5423 / B2 高橋 嗣穏 徳島/高知 24歳/51.0kg",
+            "F0 L0 0.22",
+            "1.29 0.00 0.00",
+            "1.21 0.00 0.00",
+            "52 36.62 50.00",
+            "26 35.33 56.67",
+            "",
+            "2",
+            "",
+            "3",
+            "10",
+            "8",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 51.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.77,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.08,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 3,
+          "finish_position": 6
+        },
+        {
+          "no": 6,
+          "name": "赤池 修平",
+          "class": "B1",
+          "racer_no": 4636,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 4.16,
+            "top2_rate": 22.09,
+            "top3_rate": 33.72
+          },
+          "local": {
+            "win_rate": 4.41,
+            "top2_rate": 26.01,
+            "top3_rate": 39.88
+          },
+          "motor": {
+            "no": 38,
+            "top2_rate": 32.9,
+            "top3_rate": 50.97
+          },
+          "boat": {
+            "no": 54,
+            "top2_rate": 39.04,
+            "top3_rate": 54.11
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "4636 / B1 赤池 修平 徳島/徳島 36歳/52.0kg",
+            "F0 L0 0.18",
+            "4.16 22.09 33.72",
+            "4.41 26.01 39.88",
+            "38 32.90 50.97",
+            "54 39.04 54.11",
+            "",
+            "7",
+            "",
+            "1",
+            "10",
+            "3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "8R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.73,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [
+              "キャブ"
+            ],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.04,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 2,
+          "finish_position": 5
+        }
+      ],
+      "weather": {
+        "air_temp": 9.0,
+        "wind_speed": 1.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 1.0,
+        "weather": "雨"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          1,
+          4,
+          3,
+          2,
+          6,
+          5
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "6"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "5"
+          }
+        ],
+        "winning_technique": "逃げ",
+        "payouts": {
+          "3連単": {
+            "combination": "1-4-3",
+            "amount": 1080
+          },
+          "3連複": {
+            "combination": "1=3=4",
+            "amount": 460
+          },
+          "2連単": {
+            "combination": "1-4",
+            "amount": 300
+          },
+          "2連複": {
+            "combination": "1=4",
+            "amount": 260
+          },
+          "拡連複": [
+            {
+              "combination": "1=4",
+              "amount": 130
+            },
+            {
+              "combination": "1=3",
+              "amount": 160
+            },
+            {
+              "combination": "3=4",
+              "amount": 390
+            }
+          ],
+          "単勝": {
+            "combination": "1",
+            "amount": 100
+          },
+          "複勝": [
+            {
+              "combination": "1",
+              "amount": 100
+            },
+            {
+              "combination": "4",
+              "amount": 110
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_01",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 2,
+      "racers": [
+        {
+          "no": 1,
+          "name": "一宮 稔弘",
+          "class": "B2",
+          "racer_no": 3788,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 5.95,
+            "top2_rate": 39.74,
+            "top3_rate": 56.41
+          },
+          "local": {
+            "win_rate": 6.51,
+            "top2_rate": 48.51,
+            "top3_rate": 66.34
+          },
+          "motor": {
+            "no": 22,
+            "top2_rate": 37.66,
+            "top3_rate": 59.74
+          },
+          "boat": {
+            "no": 56,
+            "top2_rate": 34.75,
+            "top3_rate": 50.35
+          },
+          "avg_st": 0.13,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "3788 / B2 一宮 稔弘 徳島/徳島 55歳/52.0kg",
+            "F0 L0 0.13",
+            "5.95 39.74 56.41",
+            "6.51 48.51 66.34",
+            "22 37.66 59.74",
+            "56 34.75 50.35",
+            "",
+            "3",
+            "",
+            "1",
+            "6",
+            "2",
+            "12",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "7R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.78,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.02,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 3,
+          "finish_position": 1
+        },
+        {
+          "no": 2,
+          "name": "田村 慶",
+          "class": "B1",
+          "racer_no": 5172,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 5.32,
+            "top2_rate": 35.09,
+            "top3_rate": 54.39
+          },
+          "local": {
+            "win_rate": 5.5,
+            "top2_rate": 36.22,
+            "top3_rate": 53.51
+          },
+          "motor": {
+            "no": 10,
+            "top2_rate": 28.08,
+            "top3_rate": 47.95
+          },
+          "boat": {
+            "no": 83,
+            "top2_rate": 34.97,
+            "top3_rate": 48.95
+          },
+          "avg_st": 0.19,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "5172 / B1 田村 慶 徳島/徳島 25歳/52.0kg",
+            "F0 L0 0.19",
+            "5.32 35.09 54.39",
+            "5.50 36.22 53.51",
+            "10 28.08 47.95",
+            "83 34.97 48.95",
+            "",
+            "8",
+            "",
+            "2",
+            "12",
+            "5",
+            "10",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "10R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.76,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.09,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 1,
+          "finish_position": 3
+        },
+        {
+          "no": 3,
+          "name": "金子 龍斗",
+          "class": "B1",
+          "racer_no": 5329,
+          "weight": 50.0,
+          "national": {
+            "win_rate": 5.38,
+            "top2_rate": 35.78,
+            "top3_rate": 55.05
+          },
+          "local": {
+            "win_rate": 4.75,
+            "top2_rate": 20.0,
+            "top3_rate": 50.0
+          },
+          "motor": {
+            "no": 70,
+            "top2_rate": 33.09,
+            "top3_rate": 48.2
+          },
+          "boat": {
+            "no": 53,
+            "top2_rate": 45.26,
+            "top3_rate": 60.58
+          },
+          "avg_st": 0.16,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "5329 / B1 金子 龍斗 兵庫/兵庫 23歳/50.0kg",
+            "F0 L0 0.16",
+            "5.38 35.78 55.05",
+            "4.75 20.00 50.00",
+            "70 33.09 48.20",
+            "53 45.26 60.58",
+            "",
+            "5",
+            "9",
+            "8",
+            "",
+            "5",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "12R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 50.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.9,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.33,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 6,
+          "finish_position": 5
+        },
+        {
+          "no": 4,
+          "name": "田村 隆信",
+          "class": "A1",
+          "racer_no": 4028,
+          "weight": 55.4,
+          "national": {
+            "win_rate": 5.8,
+            "top2_rate": 35.2,
+            "top3_rate": 57.6
+          },
+          "local": {
+            "win_rate": 6.56,
+            "top2_rate": 46.26,
+            "top3_rate": 62.59
+          },
+          "motor": {
+            "no": 54,
+            "top2_rate": 36.43,
+            "top3_rate": 55.0
+          },
+          "boat": {
+            "no": 82,
+            "top2_rate": 31.94,
+            "top3_rate": 47.22
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "4028 / A1 田村 隆信 徳島/徳島 48歳/55.4kg",
+            "F0 L0 0.15",
+            "5.80 35.20 57.60",
+            "6.56 46.26 62.59",
+            "54 36.43 55.00",
+            "82 31.94 47.22",
+            "",
+            "9",
+            "",
+            "1",
+            "11",
+            "4",
+            "11",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "8R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 55.4,
+            "adjust_weight": null,
+            "exhibition_time": 6.76,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.01,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 2,
+          "finish_position": 2
+        },
+        {
+          "no": 5,
+          "name": "米田 隆弘",
+          "class": "B1",
+          "racer_no": 3643,
+          "weight": 53.3,
+          "national": {
+            "win_rate": 5.24,
+            "top2_rate": 30.0,
+            "top3_rate": 52.22
+          },
+          "local": {
+            "win_rate": 4.63,
+            "top2_rate": 18.75,
+            "top3_rate": 37.5
+          },
+          "motor": {
+            "no": 12,
+            "top2_rate": 38.93,
+            "top3_rate": 52.35
+          },
+          "boat": {
+            "no": 50,
+            "top2_rate": 39.16,
+            "top3_rate": 53.85
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "3643 / B1 米田 隆弘 岡山/岡山 54歳/53.3kg",
+            "F0 L0 0.18",
+            "5.24 30.00 52.22",
+            "4.63 18.75 37.50",
+            "12 38.93 52.35",
+            "50 39.16 53.85",
+            "",
+            "3",
+            "9",
+            "7",
+            "",
+            "3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "9R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 53.3,
+            "adjust_weight": null,
+            "exhibition_time": 6.8,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.05,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 5,
+          "finish_position": 4
+        },
+        {
+          "no": 6,
+          "name": "山本 兼士",
+          "class": "B1",
+          "racer_no": 3977,
+          "weight": 53.3,
+          "national": {
+            "win_rate": 4.5,
+            "top2_rate": 18.87,
+            "top3_rate": 45.28
+          },
+          "local": {
+            "win_rate": 4.45,
+            "top2_rate": 16.98,
+            "top3_rate": 37.74
+          },
+          "motor": {
+            "no": 57,
+            "top2_rate": 34.72,
+            "top3_rate": 47.92
+          },
+          "boat": {
+            "no": 52,
+            "top2_rate": 32.21,
+            "top3_rate": 46.31
+          },
+          "avg_st": 0.18,
+          "f_count": 1,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "3977 / B1 山本 兼士 大阪/大阪 49歳/53.3kg",
+            "F1 L0 0.18",
+            "4.50 18.87 45.28",
+            "4.45 16.98 37.74",
+            "57 34.72 47.92",
+            "52 32.21 46.31",
+            "",
+            "2",
+            "",
+            "3",
+            "9",
+            "4",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "11R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 53.3,
+            "adjust_weight": null,
+            "exhibition_time": 6.78,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.03,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 4,
+          "finish_position": 6
+        }
+      ],
+      "weather": {
+        "air_temp": 8.0,
+        "wind_speed": 1.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 1.0,
+        "weather": "曇り"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          1,
+          4,
+          2,
+          5,
+          3,
+          6
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "6"
+          }
+        ],
+        "winning_technique": "逃げ",
+        "payouts": {
+          "3連単": {
+            "combination": "1-4-2",
+            "amount": 740
+          },
+          "3連複": {
+            "combination": "1=2=4",
+            "amount": 230
+          },
+          "2連単": {
+            "combination": "1-4",
+            "amount": 350
+          },
+          "2連複": {
+            "combination": "1=4",
+            "amount": 350
+          },
+          "拡連複": [
+            {
+              "combination": "1=4",
+              "amount": 120
+            },
+            {
+              "combination": "1=2",
+              "amount": 140
+            },
+            {
+              "combination": "2=4",
+              "amount": 140
+            }
+          ],
+          "単勝": {
+            "combination": "1",
+            "amount": 160
+          },
+          "複勝": [
+            {
+              "combination": "1",
+              "amount": 120
+            },
+            {
+              "combination": "4",
+              "amount": 140
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_02",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 3,
+      "racers": [
+        {
+          "no": 1,
+          "name": "島村 隆幸",
+          "class": "A1",
+          "racer_no": 4685,
+          "weight": 51.5,
+          "national": {
+            "win_rate": 7.04,
+            "top2_rate": 44.34,
+            "top3_rate": 60.38
+          },
+          "local": {
+            "win_rate": 7.3,
+            "top2_rate": 60.44,
+            "top3_rate": 74.73
+          },
+          "motor": {
+            "no": 53,
+            "top2_rate": 32.87,
+            "top3_rate": 44.76
+          },
+          "boat": {
+            "no": 60,
+            "top2_rate": 38.36,
+            "top3_rate": 60.27
+          },
+          "avg_st": 0.14,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "4685 / A1 島村 隆幸 徳島/高知 36歳/51.5kg",
+            "F0 L0 0.14",
+            "7.04 44.34 60.38",
+            "7.30 60.44 74.73",
+            "53 32.87 44.76",
+            "60 38.36 60.27",
+            "",
+            "4",
+            "12",
+            "2",
+            "9",
+            "3",
+            "12",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 51.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.76,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.08,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 3,
+          "finish_position": 1
+        },
+        {
+          "no": 2,
+          "name": "石井 伸長",
+          "class": "B1",
+          "racer_no": 5339,
+          "weight": 50.0,
+          "national": {
+            "win_rate": 5.2,
+            "top2_rate": 36.78,
+            "top3_rate": 50.57
+          },
+          "local": {
+            "win_rate": 2.94,
+            "top2_rate": 6.25,
+            "top3_rate": 15.63
+          },
+          "motor": {
+            "no": 31,
+            "top2_rate": 30.52,
+            "top3_rate": 48.05
+          },
+          "boat": {
+            "no": 79,
+            "top2_rate": 34.81,
+            "top3_rate": 52.53
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "5339 / B1 石井 伸長 香川/愛媛 26歳/50.0kg",
+            "F0 L0 0.18",
+            "5.20 36.78 50.57",
+            "2.94 6.25 15.63",
+            "31 30.52 48.05",
+            "79 34.81 52.53",
+            "",
+            "6",
+            "10",
+            "3",
+            "",
+            "7",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "11R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 50.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.76,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.07,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 4,
+          "finish_position": 2
+        },
+        {
+          "no": 3,
+          "name": "四宮 与寛",
+          "class": "A2",
+          "racer_no": 4839,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 6.0,
+            "top2_rate": 42.45,
+            "top3_rate": 63.21
+          },
+          "local": {
+            "win_rate": 6.19,
+            "top2_rate": 48.02,
+            "top3_rate": 65.54
+          },
+          "motor": {
+            "no": 26,
+            "top2_rate": 36.65,
+            "top3_rate": 52.8
+          },
+          "boat": {
+            "no": 69,
+            "top2_rate": 30.72,
+            "top3_rate": 47.06
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "4839 / A2 四宮 与寛 徳島/徳島 36歳/52.0kg",
+            "F0 L0 0.15",
+            "6.00 42.45 63.21",
+            "6.19 48.02 65.54",
+            "26 36.65 52.80",
+            "69 30.72 47.06",
+            "",
+            "8",
+            "",
+            "7",
+            "11",
+            "6",
+            "12",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "7R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.75,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.17,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 2,
+          "finish_position": 3
+        },
+        {
+          "no": 4,
+          "name": "垂水 悠",
+          "class": "B1",
+          "racer_no": 5199,
+          "weight": 54.1,
+          "national": {
+            "win_rate": 5.34,
+            "top2_rate": 39.13,
+            "top3_rate": 50.43
+          },
+          "local": {
+            "win_rate": 5.28,
+            "top2_rate": 32.14,
+            "top3_rate": 50.51
+          },
+          "motor": {
+            "no": 29,
+            "top2_rate": 37.42,
+            "top3_rate": 51.61
+          },
+          "boat": {
+            "no": 16,
+            "top2_rate": 32.47,
+            "top3_rate": 49.35
+          },
+          "avg_st": 0.11,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "5199 / B1 垂水 悠 徳島/徳島 24歳/54.1kg",
+            "F0 L0 0.11",
+            "5.34 39.13 50.43",
+            "5.28 32.14 50.51",
+            "29 37.42 51.61",
+            "16 32.47 49.35",
+            "",
+            "3",
+            "",
+            "6",
+            "12",
+            "4",
+            "9",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "10R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 54.1,
+            "adjust_weight": null,
+            "exhibition_time": 6.76,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.02,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 5,
+          "finish_position": 5
+        },
+        {
+          "no": 5,
+          "name": "松尾 祭",
+          "class": "A2",
+          "racer_no": 4452,
+          "weight": 52.2,
+          "national": {
+            "win_rate": 5.75,
+            "top2_rate": 38.24,
+            "top3_rate": 57.35
+          },
+          "local": {
+            "win_rate": 6.02,
+            "top2_rate": 38.89,
+            "top3_rate": 53.7
+          },
+          "motor": {
+            "no": 24,
+            "top2_rate": 34.9,
+            "top3_rate": 50.34
+          },
+          "boat": {
+            "no": 51,
+            "top2_rate": 42.07,
+            "top3_rate": 59.31
+          },
+          "avg_st": 0.17,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "4452 / A2 松尾 祭 香川/愛媛 39歳/52.2kg",
+            "F0 L0 0.17",
+            "5.75 38.24 57.35",
+            "6.02 38.89 53.70",
+            "24 34.90 50.34",
+            "51 42.07 59.31",
+            "",
+            "7",
+            "11",
+            "5",
+            "10",
+            "8",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "12R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 52.2,
+            "adjust_weight": null,
+            "exhibition_time": 6.76,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.02,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 6,
+          "finish_position": 4
+        },
+        {
+          "no": 6,
+          "name": "三木 晴斗",
+          "class": "B1",
+          "racer_no": 5249,
+          "weight": 52.1,
+          "national": {
+            "win_rate": 5.14,
+            "top2_rate": 31.19,
+            "top3_rate": 50.46
+          },
+          "local": {
+            "win_rate": 5.39,
+            "top2_rate": 36.3,
+            "top3_rate": 56.16
+          },
+          "motor": {
+            "no": 67,
+            "top2_rate": 35.46,
+            "top3_rate": 48.23
+          },
+          "boat": {
+            "no": 12,
+            "top2_rate": 32.0,
+            "top3_rate": 47.33
+          },
+          "avg_st": 0.16,
+          "f_count": 1,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "5249 / B1 三木 晴斗 徳島/徳島 24歳/52.1kg",
+            "F1 L0 0.16",
+            "5.14 31.19 50.46",
+            "5.39 36.30 56.16",
+            "67 35.46 48.23",
+            "12 32.00 47.33",
+            "",
+            "5",
+            "11",
+            "5",
+            "",
+            "9",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 52.1,
+            "adjust_weight": null,
+            "exhibition_time": 6.71,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.09,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 1,
+          "finish_position": 6
+        }
+      ],
+      "weather": {
+        "air_temp": 9.0,
+        "wind_speed": 0.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 1.0,
+        "weather": "晴"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          1,
+          2,
+          3,
+          5,
+          4,
+          6
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "6"
+          }
+        ],
+        "winning_technique": "逃げ",
+        "payouts": {
+          "3連単": {
+            "combination": "1-2-3",
+            "amount": 1170
+          },
+          "3連複": {
+            "combination": "1=2=3",
+            "amount": 410
+          },
+          "2連単": {
+            "combination": "1-2",
+            "amount": 460
+          },
+          "2連複": {
+            "combination": "1=2",
+            "amount": 470
+          },
+          "拡連複": [
+            {
+              "combination": "1=2",
+              "amount": 230
+            },
+            {
+              "combination": "1=3",
+              "amount": 150
+            },
+            {
+              "combination": "2=3",
+              "amount": 510
+            }
+          ],
+          "単勝": {
+            "combination": "1",
+            "amount": 130
+          },
+          "複勝": [
+            {
+              "combination": "1",
+              "amount": 100
+            },
+            {
+              "combination": "2",
+              "amount": 200
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_03",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 4,
+      "racers": [
+        {
+          "no": 1,
+          "name": "菅 章哉",
+          "class": "A1",
+          "racer_no": 4571,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 6.9,
+            "top2_rate": 53.19,
+            "top3_rate": 60.64
+          },
+          "local": {
+            "win_rate": 7.47,
+            "top2_rate": 62.02,
+            "top3_rate": 69.77
+          },
+          "motor": {
+            "no": 13,
+            "top2_rate": 41.1,
+            "top3_rate": 64.38
+          },
+          "boat": {
+            "no": 32,
+            "top2_rate": 40.27,
+            "top3_rate": 58.39
+          },
+          "avg_st": 0.14,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "4571 / A1 菅 章哉 徳島/徳島 38歳/52.0kg",
+            "F0 L0 0.14",
+            "6.90 53.19 60.64",
+            "7.47 62.02 69.77",
+            "13 41.10 64.38",
+            "32 40.27 58.39",
+            "",
+            "2",
+            "12",
+            "5",
+            "12",
+            "2",
+            "9",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.64,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.22,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 1,
+          "finish_position": 1
+        },
+        {
+          "no": 2,
+          "name": "中岡 駿",
+          "class": "B1",
+          "racer_no": 5407,
+          "weight": 52.3,
+          "national": {
+            "win_rate": 3.68,
+            "top2_rate": 17.05,
+            "top3_rate": 30.68
+          },
+          "local": {
+            "win_rate": 4.44,
+            "top2_rate": 22.22,
+            "top3_rate": 38.89
+          },
+          "motor": {
+            "no": 51,
+            "top2_rate": 33.33,
+            "top3_rate": 51.33
+          },
+          "boat": {
+            "no": 67,
+            "top2_rate": 38.67,
+            "top3_rate": 54.67
+          },
+          "avg_st": 0.19,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "5407 / B1 中岡 駿 香川/香川 22歳/52.3kg",
+            "F0 L0 0.19",
+            "3.68 17.05 30.68",
+            "4.44 22.22 38.89",
+            "51 33.33 51.33",
+            "67 38.67 54.67",
+            "",
+            "4",
+            "",
+            "5",
+            "11",
+            "6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "10R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 52.3,
+            "adjust_weight": null,
+            "exhibition_time": 6.8,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.12,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 5,
+          "finish_position": 6
+        },
+        {
+          "no": 3,
+          "name": "葛原 大陽",
+          "class": "A2",
+          "racer_no": 4596,
+          "weight": 52.2,
+          "national": {
+            "win_rate": 6.64,
+            "top2_rate": 47.66,
+            "top3_rate": 73.83
+          },
+          "local": {
+            "win_rate": 6.3,
+            "top2_rate": 46.59,
+            "top3_rate": 64.2
+          },
+          "motor": {
+            "no": 61,
+            "top2_rate": 31.65,
+            "top3_rate": 51.27
+          },
+          "boat": {
+            "no": 65,
+            "top2_rate": 35.37,
+            "top3_rate": 55.1
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "4596 / A2 葛原 大陽 徳島/徳島 43歳/52.2kg",
+            "F0 L0 0.15",
+            "6.64 47.66 73.83",
+            "6.30 46.59 64.20",
+            "61 31.65 51.27",
+            "65 35.37 55.10",
+            "",
+            "5",
+            "10",
+            "3",
+            "12",
+            "4",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "12R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 52.2,
+            "adjust_weight": null,
+            "exhibition_time": 6.88,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.33,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 6,
+          "finish_position": 2
+        },
+        {
+          "no": 4,
+          "name": "水原 慎",
+          "class": "B1",
+          "racer_no": 4691,
+          "weight": 50.5,
+          "national": {
+            "win_rate": 4.32,
+            "top2_rate": 21.05,
+            "top3_rate": 36.84
+          },
+          "local": {
+            "win_rate": 4.83,
+            "top2_rate": 27.78,
+            "top3_rate": 44.44
+          },
+          "motor": {
+            "no": 34,
+            "top2_rate": 36.3,
+            "top3_rate": 49.32
+          },
+          "boat": {
+            "no": 22,
+            "top2_rate": 31.21,
+            "top3_rate": 47.77
+          },
+          "avg_st": 0.17,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "4691 / B1 水原 慎 徳島/徳島 43歳/50.5kg",
+            "F0 L0 0.17",
+            "4.32 21.05 36.84",
+            "4.83 27.78 44.44",
+            "34 36.30 49.32",
+            "22 31.21 47.77",
+            "",
+            "4",
+            "9",
+            "6",
+            "",
+            "1",
+            "10",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "11R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 50.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.78,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.08,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 4,
+          "finish_position": 5
+        },
+        {
+          "no": 5,
+          "name": "田中 駿兵",
+          "class": "A1",
+          "racer_no": 5278,
+          "weight": 52.1,
+          "national": {
+            "win_rate": 6.86,
+            "top2_rate": 51.46,
+            "top3_rate": 66.99
+          },
+          "local": {
+            "win_rate": 6.68,
+            "top2_rate": 50.31,
+            "top3_rate": 67.92
+          },
+          "motor": {
+            "no": 59,
+            "top2_rate": 37.41,
+            "top3_rate": 53.06
+          },
+          "boat": {
+            "no": 21,
+            "top2_rate": 38.67,
+            "top3_rate": 55.33
+          },
+          "avg_st": 0.14,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "5278 / A1 田中 駿兵 徳島/徳島 24歳/52.1kg",
+            "F0 L0 0.14",
+            "6.86 51.46 66.99",
+            "6.68 50.31 67.92",
+            "59 37.41 53.06",
+            "21 38.67 55.33",
+            "",
+            "8",
+            "12",
+            "10",
+            "",
+            "7",
+            "12",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "9R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 52.1,
+            "adjust_weight": null,
+            "exhibition_time": 6.67,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.11,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 2,
+          "finish_position": 4
+        },
+        {
+          "no": 6,
+          "name": "片岡 秀樹",
+          "class": "B1",
+          "racer_no": 4167,
+          "weight": 53.5,
+          "national": {
+            "win_rate": 4.69,
+            "top2_rate": 24.49,
+            "top3_rate": 44.9
+          },
+          "local": {
+            "win_rate": 4.81,
+            "top2_rate": 25.93,
+            "top3_rate": 46.67
+          },
+          "motor": {
+            "no": 81,
+            "top2_rate": 33.1,
+            "top3_rate": 46.21
+          },
+          "boat": {
+            "no": 75,
+            "top2_rate": 38.78,
+            "top3_rate": 61.22
+          },
+          "avg_st": 0.16,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "4167 / B1 片岡 秀樹 徳島/徳島 44歳/53.5kg",
+            "F0 L0 0.16",
+            "4.69 24.49 44.90",
+            "4.81 25.93 46.67",
+            "81 33.10 46.21",
+            "75 38.78 61.22",
+            "",
+            "5",
+            "",
+            "2",
+            "8",
+            "4",
+            "8",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 53.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.77,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.18,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 3,
+          "finish_position": 3
+        }
+      ],
+      "weather": {
+        "air_temp": 10.0,
+        "wind_speed": 1.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 1.0,
+        "weather": "曇り"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          1,
+          3,
+          6,
+          5,
+          4,
+          2
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "6"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "2"
+          }
+        ],
+        "winning_technique": "逃げ",
+        "payouts": {
+          "3連単": {
+            "combination": "1-3-6",
+            "amount": 4430
+          },
+          "3連複": {
+            "combination": "1=3=6",
+            "amount": 3570
+          },
+          "2連単": {
+            "combination": "1-3",
+            "amount": 230
+          },
+          "2連複": {
+            "combination": "1=3",
+            "amount": 340
+          },
+          "拡連複": [
+            {
+              "combination": "1=3",
+              "amount": 180
+            },
+            {
+              "combination": "1=6",
+              "amount": 620
+            },
+            {
+              "combination": "3=6",
+              "amount": 1890
+            }
+          ],
+          "単勝": {
+            "combination": "1",
+            "amount": 120
+          },
+          "複勝": [
+            {
+              "combination": "1",
+              "amount": 100
+            },
+            {
+              "combination": "3",
+              "amount": 260
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_04",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 5,
+      "racers": [
+        {
+          "no": 1,
+          "name": "吉岡 誠",
+          "class": "B1",
+          "racer_no": 3567,
+          "weight": 56.1,
+          "national": {
+            "win_rate": 3.41,
+            "top2_rate": 20.0,
+            "top3_rate": 27.14
+          },
+          "local": {
+            "win_rate": 2.63,
+            "top2_rate": 0.0,
+            "top3_rate": 12.5
+          },
+          "motor": {
+            "no": 50,
+            "top2_rate": 37.5,
+            "top3_rate": 57.24
+          },
+          "boat": {
+            "no": 61,
+            "top2_rate": 32.43,
+            "top3_rate": 47.97
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "3567 / B1 吉岡 誠 山口/山口 56歳/56.1kg",
+            "F0 L0 0.18",
+            "3.41 20.00 27.14",
+            "2.63 0.00 12.50",
+            "50 37.50 57.24",
+            "61 32.43 47.97",
+            "",
+            "5",
+            "",
+            "2",
+            "10",
+            "1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "9R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 56.1,
+            "adjust_weight": null,
+            "exhibition_time": 6.78,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.16,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 4,
+          "finish_position": 6
+        },
+        {
+          "no": 2,
+          "name": "河野 大",
+          "class": "A1",
+          "racer_no": 4704,
+          "weight": 51.5,
+          "national": {
+            "win_rate": 5.83,
+            "top2_rate": 33.83,
+            "top3_rate": 51.88
+          },
+          "local": {
+            "win_rate": 6.32,
+            "top2_rate": 45.39,
+            "top3_rate": 61.84
+          },
+          "motor": {
+            "no": 11,
+            "top2_rate": 41.13,
+            "top3_rate": 55.32
+          },
+          "boat": {
+            "no": 19,
+            "top2_rate": 33.12,
+            "top3_rate": 56.05
+          },
+          "avg_st": 0.14,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "4704 / A1 河野 大 徳島/徳島 38歳/51.5kg",
+            "F0 L0 0.14",
+            "5.83 33.83 51.88",
+            "6.32 45.39 61.84",
+            "11 41.13 55.32",
+            "19 33.12 56.05",
+            "",
+            "6",
+            "12",
+            "6",
+            "",
+            "2",
+            "11",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "10R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 51.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.72,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.11,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 1,
+          "finish_position": 4
+        },
+        {
+          "no": 3,
+          "name": "松本 弓雄",
+          "class": "B1",
+          "racer_no": 4390,
+          "weight": 52.6,
+          "national": {
+            "win_rate": 3.98,
+            "top2_rate": 16.07,
+            "top3_rate": 37.5
+          },
+          "local": {
+            "win_rate": 4.46,
+            "top2_rate": 20.92,
+            "top3_rate": 42.48
+          },
+          "motor": {
+            "no": 64,
+            "top2_rate": 36.55,
+            "top3_rate": 52.41
+          },
+          "boat": {
+            "no": 38,
+            "top2_rate": 32.69,
+            "top3_rate": 49.36
+          },
+          "avg_st": 0.2,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "4390 / B1 松本 弓雄 徳島/高知 40歳/52.6kg",
+            "F0 L0 0.20",
+            "3.98 16.07 37.50",
+            "4.46 20.92 42.48",
+            "64 36.55 52.41",
+            "38 32.69 49.36",
+            "",
+            "2",
+            "9",
+            "4",
+            "",
+            "2",
+            "7",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 52.6,
+            "adjust_weight": null,
+            "exhibition_time": 6.83,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.14,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 5,
+          "finish_position": 3
+        },
+        {
+          "no": 4,
+          "name": "藤山 湧太",
+          "class": "B2",
+          "racer_no": 5403,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 3.18,
+            "top2_rate": 8.22,
+            "top3_rate": 20.55
+          },
+          "local": {
+            "win_rate": 2.55,
+            "top2_rate": 5.81,
+            "top3_rate": 12.79
+          },
+          "motor": {
+            "no": 80,
+            "top2_rate": 32.7,
+            "top3_rate": 48.43
+          },
+          "boat": {
+            "no": 58,
+            "top2_rate": 37.25,
+            "top3_rate": 53.59
+          },
+          "avg_st": 0.2,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "5403 / B2 藤山 湧太 徳島/徳島 23歳/52.0kg",
+            "F0 L0 0.20",
+            "3.18 8.22 20.55",
+            "2.55 5.81 12.79",
+            "80 32.70 48.43",
+            "58 37.25 53.59",
+            "",
+            "7",
+            "",
+            "4",
+            "8",
+            "6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "12R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.72,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.04,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 2,
+          "finish_position": 2
+        },
+        {
+          "no": 5,
+          "name": "林 美憲",
+          "class": "A1",
+          "racer_no": 3743,
+          "weight": 52.2,
+          "national": {
+            "win_rate": 6.05,
+            "top2_rate": 47.52,
+            "top3_rate": 60.99
+          },
+          "local": {
+            "win_rate": 6.31,
+            "top2_rate": 46.69,
+            "top3_rate": 62.81
+          },
+          "motor": {
+            "no": 37,
+            "top2_rate": 40.0,
+            "top3_rate": 52.41
+          },
+          "boat": {
+            "no": 59,
+            "top2_rate": 38.51,
+            "top3_rate": 51.35
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "3743 / A1 林 美憲 徳島/徳島 52歳/52.2kg",
+            "F0 L0 0.15",
+            "6.05 47.52 60.99",
+            "6.31 46.69 62.81",
+            "37 40.00 52.41",
+            "59 38.51 51.35",
+            "",
+            "6",
+            "11",
+            "3",
+            "8",
+            "8",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "11R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 52.2,
+            "adjust_weight": null,
+            "exhibition_time": 6.83,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.1,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 6,
+          "finish_position": 1
+        },
+        {
+          "no": 6,
+          "name": "上馬場 風依",
+          "class": "B2",
+          "racer_no": 5452,
+          "weight": 52.0,
+          "national": {
+            "win_rate": null,
+            "top2_rate": null,
+            "top3_rate": null
+          },
+          "local": {
+            "win_rate": null,
+            "top2_rate": null,
+            "top3_rate": null
+          },
+          "motor": {
+            "no": null,
+            "top2_rate": null,
+            "top3_rate": null
+          },
+          "boat": {
+            "no": null,
+            "top2_rate": null,
+            "top3_rate": null
+          },
+          "avg_st": null,
+          "f_count": null,
+          "l_count": null,
+          "_raw_cells": [
+            "６",
+            "",
+            "5452 / B2 上馬場 風依 広島/広島 21歳/52.0kg",
+            "F0 L0 -",
+            "1.36 0.00 0.00",
+            "1.33 0.00 0.00",
+            "28 34.93 47.26",
+            "74 41.22 58.78",
+            "",
+            "3",
+            "",
+            "1",
+            "5",
+            "4",
+            "10",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.75,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.04,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": null,
+          "local_win_rate_rank": null,
+          "motor_top2_rate_rank": null,
+          "exhibition_time_rank": 3,
+          "finish_position": 5
+        }
+      ],
+      "weather": {
+        "air_temp": 10.0,
+        "wind_speed": 0.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 1.0,
+        "weather": "雨"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          5,
+          4,
+          3,
+          2,
+          6,
+          1
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "6"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "1"
+          }
+        ],
+        "winning_technique": "差し",
+        "payouts": {
+          "3連単": {
+            "combination": "5-4-3",
+            "amount": 10800
+          },
+          "3連複": {
+            "combination": "3=4=5",
+            "amount": 1850
+          },
+          "2連単": {
+            "combination": "5-4",
+            "amount": 2470
+          },
+          "2連複": {
+            "combination": "4=5",
+            "amount": 1100
+          },
+          "拡連複": [
+            {
+              "combination": "4=5",
+              "amount": 280
+            },
+            {
+              "combination": "3=5",
+              "amount": 520
+            },
+            {
+              "combination": "3=4",
+              "amount": 700
+            }
+          ],
+          "単勝": {
+            "combination": "5",
+            "amount": 600
+          },
+          "複勝": [
+            {
+              "combination": "5",
+              "amount": 180
+            },
+            {
+              "combination": "4",
+              "amount": 130
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_05",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 6,
+      "racers": [
+        {
+          "no": 1,
+          "name": "中嶋 達也",
+          "class": "B1",
+          "racer_no": 4449,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 3.73,
+            "top2_rate": 17.92,
+            "top3_rate": 30.19
+          },
+          "local": {
+            "win_rate": 3.8,
+            "top2_rate": 13.33,
+            "top3_rate": 26.67
+          },
+          "motor": {
+            "no": 66,
+            "top2_rate": 35.1,
+            "top3_rate": 58.28
+          },
+          "boat": {
+            "no": 76,
+            "top2_rate": 36.91,
+            "top3_rate": 55.7
+          },
+          "avg_st": 0.16,
+          "f_count": 1,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "4449 / B1 中嶋 達也 兵庫/兵庫 39歳/52.0kg",
+            "F1 L0 0.16",
+            "3.73 17.92 30.19",
+            "3.80 13.33 26.67",
+            "66 35.10 58.28",
+            "76 36.91 55.70",
+            "",
+            "6",
+            "",
+            "1",
+            "7",
+            "3",
+            "9",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.77,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.34,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 4,
+          "finish_position": 1
+        },
+        {
+          "no": 2,
+          "name": "堀本 和也",
+          "class": "A2",
+          "racer_no": 4732,
+          "weight": 54.0,
+          "national": {
+            "win_rate": 6.82,
+            "top2_rate": 50.89,
+            "top3_rate": 74.11
+          },
+          "local": {
+            "win_rate": 6.22,
+            "top2_rate": 43.59,
+            "top3_rate": 63.46
+          },
+          "motor": {
+            "no": 25,
+            "top2_rate": 31.52,
+            "top3_rate": 51.52
+          },
+          "boat": {
+            "no": 70,
+            "top2_rate": 38.0,
+            "top3_rate": 51.33
+          },
+          "avg_st": 0.12,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "4732 / A2 堀本 和也 徳島/徳島 37歳/54.0kg",
+            "F0 L0 0.12",
+            "6.82 50.89 74.11",
+            "6.22 43.59 63.46",
+            "25 31.52 51.52",
+            "70 38.00 51.33",
+            "",
+            "3",
+            "10",
+            "8",
+            "12",
+            "3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "11R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 54.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.71,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.09,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 1,
+          "finish_position": 2
+        },
+        {
+          "no": 3,
+          "name": "上村 慎太郎",
+          "class": "B1",
+          "racer_no": 4567,
+          "weight": 51.5,
+          "national": {
+            "win_rate": 4.48,
+            "top2_rate": 20.59,
+            "top3_rate": 40.2
+          },
+          "local": {
+            "win_rate": 4.14,
+            "top2_rate": 13.64,
+            "top3_rate": 27.27
+          },
+          "motor": {
+            "no": 71,
+            "top2_rate": 35.21,
+            "top3_rate": 55.63
+          },
+          "boat": {
+            "no": 15,
+            "top2_rate": 30.72,
+            "top3_rate": 50.33
+          },
+          "avg_st": 0.23,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "4567 / B1 上村 慎太郎 山口/山口 38歳/51.5kg",
+            "F0 L0 0.23",
+            "4.48 20.59 40.20",
+            "4.14 13.64 27.27",
+            "71 35.21 55.63",
+            "15 30.72 50.33",
+            "",
+            "6",
+            "",
+            "2",
+            "7",
+            "2",
+            "10",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 51.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.77,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.12,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 5,
+          "finish_position": 3
+        },
+        {
+          "no": 4,
+          "name": "山田 祐也",
+          "class": "A1",
+          "racer_no": 4757,
+          "weight": 52.1,
+          "national": {
+            "win_rate": 6.64,
+            "top2_rate": 45.93,
+            "top3_rate": 61.48
+          },
+          "local": {
+            "win_rate": 7.25,
+            "top2_rate": 57.14,
+            "top3_rate": 73.29
+          },
+          "motor": {
+            "no": 17,
+            "top2_rate": 33.12,
+            "top3_rate": 56.49
+          },
+          "boat": {
+            "no": 66,
+            "top2_rate": 34.93,
+            "top3_rate": 54.79
+          },
+          "avg_st": 0.15,
+          "f_count": 1,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "4757 / A1 山田 祐也 徳島/高知 37歳/52.1kg",
+            "F1 L0 0.15",
+            "6.64 45.93 61.48",
+            "7.25 57.14 73.29",
+            "17 33.12 56.49",
+            "66 34.93 54.79",
+            "",
+            "7",
+            "12",
+            "4",
+            "",
+            "5",
+            "11",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "12R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 52.1,
+            "adjust_weight": null,
+            "exhibition_time": 6.76,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.01,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 2,
+          "finish_position": 5
+        },
+        {
+          "no": 5,
+          "name": "烏野 賢太",
+          "class": "A1",
+          "racer_no": 3304,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 6.01,
+            "top2_rate": 43.66,
+            "top3_rate": 61.27
+          },
+          "local": {
+            "win_rate": 5.92,
+            "top2_rate": 37.64,
+            "top3_rate": 58.99
+          },
+          "motor": {
+            "no": 60,
+            "top2_rate": 35.25,
+            "top3_rate": 46.76
+          },
+          "boat": {
+            "no": 17,
+            "top2_rate": 35.25,
+            "top3_rate": 56.12
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "3304 / A1 烏野 賢太 徳島/徳島 59歳/52.0kg",
+            "F0 L0 0.18",
+            "6.01 43.66 61.27",
+            "5.92 37.64 58.99",
+            "60 35.25 46.76",
+            "17 35.25 56.12",
+            "",
+            "1",
+            "11",
+            "6",
+            "10",
+            "7",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "10R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.85,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.01,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 6,
+          "finish_position": 4
+        },
+        {
+          "no": 6,
+          "name": "高橋 嗣穏",
+          "class": "B2",
+          "racer_no": 5423,
+          "weight": 51.0,
+          "national": {
+            "win_rate": 1.29,
+            "top2_rate": 0.0,
+            "top3_rate": 0.0
+          },
+          "local": {
+            "win_rate": 1.21,
+            "top2_rate": 0.0,
+            "top3_rate": 0.0
+          },
+          "motor": {
+            "no": 52,
+            "top2_rate": 36.62,
+            "top3_rate": 50.0
+          },
+          "boat": {
+            "no": 26,
+            "top2_rate": 35.33,
+            "top3_rate": 56.67
+          },
+          "avg_st": 0.22,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "5423 / B2 高橋 嗣穏 徳島/高知 24歳/51.0kg",
+            "F0 L0 0.22",
+            "1.29 0.00 0.00",
+            "1.21 0.00 0.00",
+            "52 36.62 50.00",
+            "26 35.33 56.67",
+            "",
+            "2",
+            "",
+            "3",
+            "10",
+            "8",
+            "",
+            "1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "1R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 51.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.76,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.09,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 3,
+          "finish_position": 6
+        }
+      ],
+      "weather": {
+        "air_temp": 10.0,
+        "wind_speed": 0.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 1.0,
+        "weather": "雨"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          1,
+          2,
+          3,
+          5,
+          4,
+          6
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "6"
+          }
+        ],
+        "winning_technique": "逃げ",
+        "payouts": {
+          "3連単": {
+            "combination": "1-2-3",
+            "amount": 7900
+          },
+          "3連複": {
+            "combination": "1=2=3",
+            "amount": 2260
+          },
+          "2連単": {
+            "combination": "1-2",
+            "amount": 1780
+          },
+          "2連複": {
+            "combination": "1=2",
+            "amount": 910
+          },
+          "拡連複": [
+            {
+              "combination": "1=2",
+              "amount": 390
+            },
+            {
+              "combination": "1=3",
+              "amount": 510
+            },
+            {
+              "combination": "2=3",
+              "amount": 460
+            }
+          ],
+          "単勝": {
+            "combination": "1",
+            "amount": 530
+          },
+          "複勝": [
+            {
+              "combination": "1",
+              "amount": 150
+            },
+            {
+              "combination": "2",
+              "amount": 140
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_06",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 7,
+      "racers": [
+        {
+          "no": 1,
+          "name": "佐藤 駿介",
+          "class": "B1",
+          "racer_no": 4846,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 3.75,
+            "top2_rate": 22.43,
+            "top3_rate": 31.78
+          },
+          "local": {
+            "win_rate": 4.27,
+            "top2_rate": 15.38,
+            "top3_rate": 38.46
+          },
+          "motor": {
+            "no": 14,
+            "top2_rate": 38.31,
+            "top3_rate": 52.6
+          },
+          "boat": {
+            "no": 10,
+            "top2_rate": 44.74,
+            "top3_rate": 63.16
+          },
+          "avg_st": 0.17,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "4846 / B1 佐藤 駿介 山口/山口 33歳/52.0kg",
+            "F0 L0 0.17",
+            "3.75 22.43 31.78",
+            "4.27 15.38 38.46",
+            "14 38.31 52.60",
+            "10 44.74 63.16",
+            "",
+            "1",
+            "9",
+            "8",
+            "",
+            "2",
+            "",
+            "1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "1R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.82,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.1,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 2,
+          "finish_position": 3
+        },
+        {
+          "no": 2,
+          "name": "夏山 亮平",
+          "class": "B1",
+          "racer_no": 4462,
+          "weight": 58.9,
+          "national": {
+            "win_rate": 4.8,
+            "top2_rate": 28.57,
+            "top3_rate": 45.05
+          },
+          "local": {
+            "win_rate": 5.51,
+            "top2_rate": 35.9,
+            "top3_rate": 53.85
+          },
+          "motor": {
+            "no": 79,
+            "top2_rate": 41.84,
+            "top3_rate": 54.61
+          },
+          "boat": {
+            "no": 77,
+            "top2_rate": 31.51,
+            "top3_rate": 42.47
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "4462 / B1 夏山 亮平 大阪/大阪 40歳/58.9kg",
+            "F0 L0 0.15",
+            "4.80 28.57 45.05",
+            "5.51 35.90 53.85",
+            "79 41.84 54.61",
+            "77 31.51 42.47",
+            "",
+            "4",
+            "8",
+            "4",
+            "",
+            "1",
+            "11",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 58.9,
+            "adjust_weight": null,
+            "exhibition_time": 6.89,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.02,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 5,
+          "finish_position": 4
+        },
+        {
+          "no": 3,
+          "name": "木山 誠一",
+          "class": "B1",
+          "racer_no": 3866,
+          "weight": 52.9,
+          "national": {
+            "win_rate": 3.4,
+            "top2_rate": 10.91,
+            "top3_rate": 25.45
+          },
+          "local": {
+            "win_rate": 3.42,
+            "top2_rate": 15.79,
+            "top3_rate": 15.79
+          },
+          "motor": {
+            "no": 16,
+            "top2_rate": 34.69,
+            "top3_rate": 48.3
+          },
+          "boat": {
+            "no": 33,
+            "top2_rate": 42.11,
+            "top3_rate": 60.53
+          },
+          "avg_st": 0.13,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "3866 / B1 木山 誠一 岡山/岡山 51歳/52.9kg",
+            "F0 L0 0.13",
+            "3.40 10.91 25.45",
+            "3.42 15.79 15.79",
+            "16 34.69 48.30",
+            "33 42.11 60.53",
+            "",
+            "1",
+            "8",
+            "5",
+            "",
+            "7",
+            "11",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 52.9,
+            "adjust_weight": null,
+            "exhibition_time": 6.89,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.04,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 6,
+          "finish_position": 5
+        },
+        {
+          "no": 4,
+          "name": "一宮 稔弘",
+          "class": "B2",
+          "racer_no": 3788,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 5.95,
+            "top2_rate": 39.74,
+            "top3_rate": 56.41
+          },
+          "local": {
+            "win_rate": 6.51,
+            "top2_rate": 48.51,
+            "top3_rate": 66.34
+          },
+          "motor": {
+            "no": 22,
+            "top2_rate": 37.66,
+            "top3_rate": 59.74
+          },
+          "boat": {
+            "no": 56,
+            "top2_rate": 34.75,
+            "top3_rate": 50.35
+          },
+          "avg_st": 0.13,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "3788 / B2 一宮 稔弘 徳島/徳島 55歳/52.0kg",
+            "F0 L0 0.13",
+            "5.95 39.74 56.41",
+            "6.51 48.51 66.34",
+            "22 37.66 59.74",
+            "56 34.75 50.35",
+            "",
+            "3",
+            "",
+            "1",
+            "6",
+            "2",
+            "12",
+            "2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.84,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.02,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 4,
+          "finish_position": 1
+        },
+        {
+          "no": 5,
+          "name": "市橋 卓士",
+          "class": "A1",
+          "racer_no": 4063,
+          "weight": 52.9,
+          "national": {
+            "win_rate": 6.33,
+            "top2_rate": 44.93,
+            "top3_rate": 61.59
+          },
+          "local": {
+            "win_rate": 6.47,
+            "top2_rate": 43.66,
+            "top3_rate": 64.08
+          },
+          "motor": {
+            "no": 30,
+            "top2_rate": 41.26,
+            "top3_rate": 55.24
+          },
+          "boat": {
+            "no": 78,
+            "top2_rate": 36.43,
+            "top3_rate": 47.86
+          },
+          "avg_st": 0.14,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "4063 / A1 市橋 卓士 徳島/徳島 47歳/52.9kg",
+            "F0 L0 0.14",
+            "6.33 44.93 61.59",
+            "6.47 43.66 64.08",
+            "30 41.26 55.24",
+            "78 36.43 47.86",
+            "",
+            "10",
+            "",
+            "2",
+            "11",
+            "1",
+            "9",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "12R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 52.9,
+            "adjust_weight": null,
+            "exhibition_time": 6.7,
+            "tilt": 0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.18,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 1,
+          "finish_position": 2
+        },
+        {
+          "no": 6,
+          "name": "四宮 与寛",
+          "class": "A2",
+          "racer_no": 4839,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 6.0,
+            "top2_rate": 42.45,
+            "top3_rate": 63.21
+          },
+          "local": {
+            "win_rate": 6.19,
+            "top2_rate": 48.02,
+            "top3_rate": 65.54
+          },
+          "motor": {
+            "no": 26,
+            "top2_rate": 36.65,
+            "top3_rate": 52.8
+          },
+          "boat": {
+            "no": 69,
+            "top2_rate": 30.72,
+            "top3_rate": 47.06
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "4839 / A2 四宮 与寛 徳島/徳島 36歳/52.0kg",
+            "F0 L0 0.15",
+            "6.00 42.45 63.21",
+            "6.19 48.02 65.54",
+            "26 36.65 52.80",
+            "69 30.72 47.06",
+            "",
+            "8",
+            "",
+            "7",
+            "11",
+            "6",
+            "12",
+            "3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "3R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.83,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.01,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 3,
+          "finish_position": null
+        }
+      ],
+      "weather": {
+        "air_temp": 9.0,
+        "wind_speed": 1.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 1.0,
+        "weather": "雨"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          4,
+          5,
+          1,
+          2,
+          3
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "転",
+            "boat_text": "6"
+          }
+        ],
+        "winning_technique": "まくり差し",
+        "payouts": {
+          "3連単": {
+            "combination": "4-5-1",
+            "amount": 2770
+          },
+          "3連複": {
+            "combination": "1=4=5",
+            "amount": 550
+          },
+          "2連単": {
+            "combination": "4-5",
+            "amount": 560
+          },
+          "2連複": {
+            "combination": "4=5",
+            "amount": 670
+          },
+          "拡連複": [
+            {
+              "combination": "4=5",
+              "amount": 280
+            },
+            {
+              "combination": "1=4",
+              "amount": 250
+            },
+            {
+              "combination": "1=5",
+              "amount": 140
+            }
+          ],
+          "単勝": {
+            "combination": "4",
+            "amount": 430
+          },
+          "複勝": [
+            {
+              "combination": "4",
+              "amount": 130
+            },
+            {
+              "combination": "5",
+              "amount": 180
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_07",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 8,
+      "racers": [
+        {
+          "no": 1,
+          "name": "田村 隆信",
+          "class": "A1",
+          "racer_no": 4028,
+          "weight": 55.4,
+          "national": {
+            "win_rate": 5.8,
+            "top2_rate": 35.2,
+            "top3_rate": 57.6
+          },
+          "local": {
+            "win_rate": 6.56,
+            "top2_rate": 46.26,
+            "top3_rate": 62.59
+          },
+          "motor": {
+            "no": 54,
+            "top2_rate": 36.43,
+            "top3_rate": 55.0
+          },
+          "boat": {
+            "no": 82,
+            "top2_rate": 31.94,
+            "top3_rate": 47.22
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "4028 / A1 田村 隆信 徳島/徳島 48歳/55.4kg",
+            "F0 L0 0.15",
+            "5.80 35.20 57.60",
+            "6.56 46.26 62.59",
+            "54 36.43 55.00",
+            "82 31.94 47.22",
+            "",
+            "9",
+            "",
+            "1",
+            "11",
+            "4",
+            "11",
+            "2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 55.4,
+            "adjust_weight": null,
+            "exhibition_time": 6.77,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.13,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 1,
+          "finish_position": 2
+        },
+        {
+          "no": 2,
+          "name": "赤池 修平",
+          "class": "B1",
+          "racer_no": 4636,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 4.16,
+            "top2_rate": 22.09,
+            "top3_rate": 33.72
+          },
+          "local": {
+            "win_rate": 4.41,
+            "top2_rate": 26.01,
+            "top3_rate": 39.88
+          },
+          "motor": {
+            "no": 38,
+            "top2_rate": 32.9,
+            "top3_rate": 50.97
+          },
+          "boat": {
+            "no": 54,
+            "top2_rate": 39.04,
+            "top3_rate": 54.11
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "4636 / B1 赤池 修平 徳島/徳島 36歳/52.0kg",
+            "F0 L0 0.18",
+            "4.16 22.09 33.72",
+            "4.41 26.01 39.88",
+            "38 32.90 50.97",
+            "54 39.04 54.11",
+            "",
+            "7",
+            "",
+            "1",
+            "10",
+            "3",
+            "",
+            "1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "1R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.84,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.06,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 3,
+          "finish_position": 3
+        },
+        {
+          "no": 3,
+          "name": "畑 和宏",
+          "class": "A2",
+          "racer_no": 3757,
+          "weight": 52.2,
+          "national": {
+            "win_rate": 5.44,
+            "top2_rate": 40.91,
+            "top3_rate": 51.82
+          },
+          "local": {
+            "win_rate": 5.28,
+            "top2_rate": 27.78,
+            "top3_rate": 52.78
+          },
+          "motor": {
+            "no": 72,
+            "top2_rate": 33.33,
+            "top3_rate": 52.08
+          },
+          "boat": {
+            "no": 39,
+            "top2_rate": 35.53,
+            "top3_rate": 56.58
+          },
+          "avg_st": 0.16,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "3757 / A2 畑 和宏 広島/広島 55歳/52.2kg",
+            "F0 L0 0.16",
+            "5.44 40.91 51.82",
+            "5.28 27.78 52.78",
+            "72 33.33 52.08",
+            "39 35.53 56.58",
+            "",
+            "2",
+            "11",
+            "4",
+            "9",
+            "5",
+            "12",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 52.2,
+            "adjust_weight": null,
+            "exhibition_time": 6.83,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.08,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 2,
+          "finish_position": 5
+        },
+        {
+          "no": 4,
+          "name": "別府 昌樹",
+          "class": "B1",
+          "racer_no": 3873,
+          "weight": 54.9,
+          "national": {
+            "win_rate": 5.92,
+            "top2_rate": 44.34,
+            "top3_rate": 62.26
+          },
+          "local": {
+            "win_rate": 5.85,
+            "top2_rate": 33.33,
+            "top3_rate": 63.64
+          },
+          "motor": {
+            "no": 77,
+            "top2_rate": 36.62,
+            "top3_rate": 61.27
+          },
+          "boat": {
+            "no": 28,
+            "top2_rate": 34.06,
+            "top3_rate": 47.1
+          },
+          "avg_st": 0.21,
+          "f_count": 1,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "3873 / B1 別府 昌樹 広島/広島 50歳/54.9kg",
+            "F1 L0 0.21",
+            "5.92 44.34 62.26",
+            "5.85 33.33 63.64",
+            "77 36.62 61.27",
+            "28 34.06 47.10",
+            "",
+            "4",
+            "10",
+            "7",
+            "",
+            "8",
+            "12",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 54.9,
+            "adjust_weight": null,
+            "exhibition_time": 6.96,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.03,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 6,
+          "finish_position": 4
+        },
+        {
+          "no": 5,
+          "name": "常盤 海心",
+          "class": "B1",
+          "racer_no": 5143,
+          "weight": 52.2,
+          "national": {
+            "win_rate": 4.82,
+            "top2_rate": 25.66,
+            "top3_rate": 46.9
+          },
+          "local": {
+            "win_rate": 4.13,
+            "top2_rate": 17.12,
+            "top3_rate": 41.44
+          },
+          "motor": {
+            "no": 65,
+            "top2_rate": 35.81,
+            "top3_rate": 52.03
+          },
+          "boat": {
+            "no": 29,
+            "top2_rate": 34.67,
+            "top3_rate": 50.67
+          },
+          "avg_st": 0.19,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "5143 / B1 常盤 海心 徳島/徳島 25歳/52.2kg",
+            "F0 L0 0.19",
+            "4.82 25.66 46.90",
+            "4.13 17.12 41.44",
+            "65 35.81 52.03",
+            "29 34.67 50.67",
+            "",
+            "1",
+            "10",
+            "6",
+            "",
+            "1",
+            "5",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 52.2,
+            "adjust_weight": null,
+            "exhibition_time": 6.92,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.1,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 5,
+          "finish_position": 6
+        },
+        {
+          "no": 6,
+          "name": "横川 聖志",
+          "class": "A2",
+          "racer_no": 4359,
+          "weight": 56.6,
+          "national": {
+            "win_rate": 5.38,
+            "top2_rate": 36.52,
+            "top3_rate": 53.04
+          },
+          "local": {
+            "win_rate": 5.89,
+            "top2_rate": 39.53,
+            "top3_rate": 60.47
+          },
+          "motor": {
+            "no": 18,
+            "top2_rate": 37.11,
+            "top3_rate": 50.94
+          },
+          "boat": {
+            "no": 62,
+            "top2_rate": 31.33,
+            "top3_rate": 47.33
+          },
+          "avg_st": 0.13,
+          "f_count": 1,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "4359 / A2 横川 聖志 徳島/徳島 42歳/56.6kg",
+            "F1 L0 0.13",
+            "5.38 36.52 53.04",
+            "5.89 39.53 60.47",
+            "18 37.11 50.94",
+            "62 31.33 47.33",
+            "",
+            "4",
+            "11",
+            "9",
+            "",
+            "6",
+            "11",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 56.6,
+            "adjust_weight": null,
+            "exhibition_time": 6.88,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.06,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 4,
+          "finish_position": 1
+        }
+      ],
+      "weather": {
+        "air_temp": 9.0,
+        "wind_speed": 1.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 1.0,
+        "weather": "雨"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          6,
+          1,
+          2,
+          4,
+          3,
+          5
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "6"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "5"
+          }
+        ],
+        "winning_technique": "まくり差し",
+        "payouts": {
+          "3連単": {
+            "combination": "6-1-2",
+            "amount": 80370
+          },
+          "3連複": {
+            "combination": "1=2=6",
+            "amount": 1840
+          },
+          "2連単": {
+            "combination": "6-1",
+            "amount": 7370
+          },
+          "2連複": {
+            "combination": "1=6",
+            "amount": 1990
+          },
+          "拡連複": [
+            {
+              "combination": "1=6",
+              "amount": 280
+            },
+            {
+              "combination": "2=6",
+              "amount": 1700
+            },
+            {
+              "combination": "1=2",
+              "amount": 200
+            }
+          ],
+          "単勝": {
+            "combination": "6",
+            "amount": 2610
+          },
+          "複勝": [
+            {
+              "combination": "6",
+              "amount": 410
+            },
+            {
+              "combination": "1",
+              "amount": 100
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_08",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 9,
+      "racers": [
+        {
+          "no": 1,
+          "name": "米田 隆弘",
+          "class": "B1",
+          "racer_no": 3643,
+          "weight": 53.3,
+          "national": {
+            "win_rate": 5.24,
+            "top2_rate": 30.0,
+            "top3_rate": 52.22
+          },
+          "local": {
+            "win_rate": 4.63,
+            "top2_rate": 18.75,
+            "top3_rate": 37.5
+          },
+          "motor": {
+            "no": 12,
+            "top2_rate": 38.93,
+            "top3_rate": 52.35
+          },
+          "boat": {
+            "no": 50,
+            "top2_rate": 39.16,
+            "top3_rate": 53.85
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "3643 / B1 米田 隆弘 岡山/岡山 54歳/53.3kg",
+            "F0 L0 0.18",
+            "5.24 30.00 52.22",
+            "4.63 18.75 37.50",
+            "12 38.93 52.35",
+            "50 39.16 53.85",
+            "",
+            "3",
+            "9",
+            "7",
+            "",
+            "3",
+            "",
+            "2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 53.3,
+            "adjust_weight": null,
+            "exhibition_time": 6.8,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.01,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 2,
+          "finish_position": 2
+        },
+        {
+          "no": 2,
+          "name": "田中 駿兵",
+          "class": "A1",
+          "racer_no": 5278,
+          "weight": 52.1,
+          "national": {
+            "win_rate": 6.86,
+            "top2_rate": 51.46,
+            "top3_rate": 66.99
+          },
+          "local": {
+            "win_rate": 6.68,
+            "top2_rate": 50.31,
+            "top3_rate": 67.92
+          },
+          "motor": {
+            "no": 59,
+            "top2_rate": 37.41,
+            "top3_rate": 53.06
+          },
+          "boat": {
+            "no": 21,
+            "top2_rate": 38.67,
+            "top3_rate": 55.33
+          },
+          "avg_st": 0.14,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "5278 / A1 田中 駿兵 徳島/徳島 24歳/52.1kg",
+            "F0 L0 0.14",
+            "6.86 51.46 66.99",
+            "6.68 50.31 67.92",
+            "59 37.41 53.06",
+            "21 38.67 55.33",
+            "",
+            "8",
+            "12",
+            "10",
+            "",
+            "7",
+            "12",
+            "4",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "4R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 52.1,
+            "adjust_weight": null,
+            "exhibition_time": 6.66,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.05,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 1,
+          "finish_position": 1
+        },
+        {
+          "no": 3,
+          "name": "武田 信一",
+          "class": "B1",
+          "racer_no": 3587,
+          "weight": 57.5,
+          "national": {
+            "win_rate": 4.27,
+            "top2_rate": 20.88,
+            "top3_rate": 39.56
+          },
+          "local": {
+            "win_rate": 4.3,
+            "top2_rate": 19.61,
+            "top3_rate": 37.25
+          },
+          "motor": {
+            "no": 20,
+            "top2_rate": 33.77,
+            "top3_rate": 52.98
+          },
+          "boat": {
+            "no": 14,
+            "top2_rate": 39.46,
+            "top3_rate": 53.06
+          },
+          "avg_st": 0.16,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "3587 / B1 武田 信一 徳島/徳島 53歳/57.5kg",
+            "F0 L0 0.16",
+            "4.27 20.88 39.56",
+            "4.30 19.61 37.25",
+            "20 33.77 52.98",
+            "14 39.46 53.06",
+            "",
+            "1",
+            "7",
+            "9",
+            "",
+            "1",
+            "8",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 57.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.84,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.11,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 5,
+          "finish_position": 3
+        },
+        {
+          "no": 4,
+          "name": "中村 将隆",
+          "class": "B1",
+          "racer_no": 4982,
+          "weight": 55.4,
+          "national": {
+            "win_rate": 4.93,
+            "top2_rate": 30.68,
+            "top3_rate": 47.73
+          },
+          "local": {
+            "win_rate": 0.0,
+            "top2_rate": 0.0,
+            "top3_rate": 0.0
+          },
+          "motor": {
+            "no": 68,
+            "top2_rate": 34.67,
+            "top3_rate": 46.0
+          },
+          "boat": {
+            "no": 11,
+            "top2_rate": 38.0,
+            "top3_rate": 56.0
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "4982 / B1 中村 将隆 兵庫/兵庫 30歳/55.4kg",
+            "F0 L0 0.15",
+            "4.93 30.68 47.73",
+            "0.00 0.00 0.00",
+            "68 34.67 46.00",
+            "11 38.00 56.00",
+            "",
+            "7",
+            "",
+            "1",
+            "9",
+            "6",
+            "",
+            "1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "1R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 55.4,
+            "adjust_weight": null,
+            "exhibition_time": 6.83,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.07,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 4,
+          "finish_position": 5
+        },
+        {
+          "no": 5,
+          "name": "吉岡 誠",
+          "class": "B1",
+          "racer_no": 3567,
+          "weight": 56.1,
+          "national": {
+            "win_rate": 3.41,
+            "top2_rate": 20.0,
+            "top3_rate": 27.14
+          },
+          "local": {
+            "win_rate": 2.63,
+            "top2_rate": 0.0,
+            "top3_rate": 12.5
+          },
+          "motor": {
+            "no": 50,
+            "top2_rate": 37.5,
+            "top3_rate": 57.24
+          },
+          "boat": {
+            "no": 61,
+            "top2_rate": 32.43,
+            "top3_rate": 47.97
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "3567 / B1 吉岡 誠 山口/山口 56歳/56.1kg",
+            "F0 L0 0.18",
+            "3.41 20.00 27.14",
+            "2.63 0.00 12.50",
+            "50 37.50 57.24",
+            "61 32.43 47.97",
+            "",
+            "5",
+            "",
+            "2",
+            "10",
+            "1",
+            "",
+            "5",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "5R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 56.1,
+            "adjust_weight": null,
+            "exhibition_time": 6.8,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.04,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 3,
+          "finish_position": 6
+        },
+        {
+          "no": 6,
+          "name": "深川 和仁",
+          "class": "B1",
+          "racer_no": 4220,
+          "weight": 53.7,
+          "national": {
+            "win_rate": 5.68,
+            "top2_rate": 42.55,
+            "top3_rate": 54.26
+          },
+          "local": {
+            "win_rate": 4.76,
+            "top2_rate": 28.0,
+            "top3_rate": 44.0
+          },
+          "motor": {
+            "no": 33,
+            "top2_rate": 42.18,
+            "top3_rate": 61.9
+          },
+          "boat": {
+            "no": 63,
+            "top2_rate": 33.33,
+            "top3_rate": 43.06
+          },
+          "avg_st": 0.18,
+          "f_count": 1,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "4220 / B1 深川 和仁 香川/香川 45歳/53.7kg",
+            "F1 L0 0.18",
+            "5.68 42.55 54.26",
+            "4.76 28.00 44.00",
+            "33 42.18 61.90",
+            "63 33.33 43.06",
+            "",
+            "2",
+            "8",
+            "11",
+            "",
+            "5",
+            "9",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 53.7,
+            "adjust_weight": null,
+            "exhibition_time": 6.84,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.09,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 6,
+          "finish_position": 4
+        }
+      ],
+      "weather": {
+        "air_temp": 9.0,
+        "wind_speed": 2.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 2.0,
+        "weather": "雨"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          2,
+          1,
+          3,
+          6,
+          4,
+          5
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "6"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "5"
+          }
+        ],
+        "winning_technique": "差し",
+        "payouts": {
+          "3連単": {
+            "combination": "2-1-3",
+            "amount": 560
+          },
+          "3連複": {
+            "combination": "1=2=3",
+            "amount": 210
+          },
+          "2連単": {
+            "combination": "2-1",
+            "amount": 280
+          },
+          "2連複": {
+            "combination": "1=2",
+            "amount": 140
+          },
+          "拡連複": [
+            {
+              "combination": "1=2",
+              "amount": 180
+            },
+            {
+              "combination": "2=3",
+              "amount": 160
+            },
+            {
+              "combination": "1=3",
+              "amount": 270
+            }
+          ],
+          "単勝": {
+            "combination": "2",
+            "amount": 130
+          },
+          "複勝": [
+            {
+              "combination": "2",
+              "amount": 100
+            },
+            {
+              "combination": "1",
+              "amount": 100
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_09",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 10,
+      "racers": [
+        {
+          "no": 1,
+          "name": "烏野 賢太",
+          "class": "A1",
+          "racer_no": 3304,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 6.01,
+            "top2_rate": 43.66,
+            "top3_rate": 61.27
+          },
+          "local": {
+            "win_rate": 5.92,
+            "top2_rate": 37.64,
+            "top3_rate": 58.99
+          },
+          "motor": {
+            "no": 60,
+            "top2_rate": 35.25,
+            "top3_rate": 46.76
+          },
+          "boat": {
+            "no": 17,
+            "top2_rate": 35.25,
+            "top3_rate": 56.12
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "3304 / A1 烏野 賢太 徳島/徳島 59歳/52.0kg",
+            "F0 L0 0.18",
+            "6.01 43.66 61.27",
+            "5.92 37.64 58.99",
+            "60 35.25 46.76",
+            "17 35.25 56.12",
+            "",
+            "1",
+            "11",
+            "6",
+            "10",
+            "7",
+            "",
+            "6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.8,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.15,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 3,
+          "finish_position": 3
+        },
+        {
+          "no": 2,
+          "name": "川田 正人",
+          "class": "B1",
+          "racer_no": 4116,
+          "weight": 51.5,
+          "national": {
+            "win_rate": 4.54,
+            "top2_rate": 22.45,
+            "top3_rate": 40.82
+          },
+          "local": {
+            "win_rate": 5.12,
+            "top2_rate": 30.09,
+            "top3_rate": 50.44
+          },
+          "motor": {
+            "no": 15,
+            "top2_rate": 44.37,
+            "top3_rate": 62.25
+          },
+          "boat": {
+            "no": 37,
+            "top2_rate": 31.33,
+            "top3_rate": 46.67
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "4116 / B1 川田 正人 徳島/徳島 45歳/51.5kg",
+            "F0 L0 0.18",
+            "4.54 22.45 40.82",
+            "5.12 30.09 50.44",
+            "15 44.37 62.25",
+            "37 31.33 46.67",
+            "",
+            "1",
+            "6",
+            "11",
+            "",
+            "3",
+            "7",
+            "1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "1R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 51.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.87,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.31,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 6,
+          "finish_position": 6
+        },
+        {
+          "no": 3,
+          "name": "田村 慶",
+          "class": "B1",
+          "racer_no": 5172,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 5.32,
+            "top2_rate": 35.09,
+            "top3_rate": 54.39
+          },
+          "local": {
+            "win_rate": 5.5,
+            "top2_rate": 36.22,
+            "top3_rate": 53.51
+          },
+          "motor": {
+            "no": 10,
+            "top2_rate": 28.08,
+            "top3_rate": 47.95
+          },
+          "boat": {
+            "no": 83,
+            "top2_rate": 34.97,
+            "top3_rate": 48.95
+          },
+          "avg_st": 0.19,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "5172 / B1 田村 慶 徳島/徳島 25歳/52.0kg",
+            "F0 L0 0.19",
+            "5.32 35.09 54.39",
+            "5.50 36.22 53.51",
+            "10 28.08 47.95",
+            "83 34.97 48.95",
+            "",
+            "8",
+            "",
+            "2",
+            "12",
+            "5",
+            "10",
+            "2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.85,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.08,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 5,
+          "finish_position": 2
+        },
+        {
+          "no": 4,
+          "name": "河野 大",
+          "class": "A1",
+          "racer_no": 4704,
+          "weight": 51.5,
+          "national": {
+            "win_rate": 5.83,
+            "top2_rate": 33.83,
+            "top3_rate": 51.88
+          },
+          "local": {
+            "win_rate": 6.32,
+            "top2_rate": 45.39,
+            "top3_rate": 61.84
+          },
+          "motor": {
+            "no": 11,
+            "top2_rate": 41.13,
+            "top3_rate": 55.32
+          },
+          "boat": {
+            "no": 19,
+            "top2_rate": 33.12,
+            "top3_rate": 56.05
+          },
+          "avg_st": 0.14,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "4704 / A1 河野 大 徳島/徳島 38歳/51.5kg",
+            "F0 L0 0.14",
+            "5.83 33.83 51.88",
+            "6.32 45.39 61.84",
+            "11 41.13 55.32",
+            "19 33.12 56.05",
+            "",
+            "6",
+            "12",
+            "6",
+            "",
+            "2",
+            "11",
+            "5",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "5R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 51.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.81,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.02,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 4,
+          "finish_position": 1
+        },
+        {
+          "no": 5,
+          "name": "中岡 駿",
+          "class": "B1",
+          "racer_no": 5407,
+          "weight": 52.3,
+          "national": {
+            "win_rate": 3.68,
+            "top2_rate": 17.05,
+            "top3_rate": 30.68
+          },
+          "local": {
+            "win_rate": 4.44,
+            "top2_rate": 22.22,
+            "top3_rate": 38.89
+          },
+          "motor": {
+            "no": 51,
+            "top2_rate": 33.33,
+            "top3_rate": 51.33
+          },
+          "boat": {
+            "no": 67,
+            "top2_rate": 38.67,
+            "top3_rate": 54.67
+          },
+          "avg_st": 0.19,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "5407 / B1 中岡 駿 香川/香川 22歳/52.3kg",
+            "F0 L0 0.19",
+            "3.68 17.05 30.68",
+            "4.44 22.22 38.89",
+            "51 33.33 51.33",
+            "67 38.67 54.67",
+            "",
+            "4",
+            "",
+            "5",
+            "11",
+            "6",
+            "",
+            "4",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "4R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 52.3,
+            "adjust_weight": null,
+            "exhibition_time": 6.76,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.18,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 1,
+          "finish_position": 5
+        },
+        {
+          "no": 6,
+          "name": "垂水 悠",
+          "class": "B1",
+          "racer_no": 5199,
+          "weight": 54.1,
+          "national": {
+            "win_rate": 5.34,
+            "top2_rate": 39.13,
+            "top3_rate": 50.43
+          },
+          "local": {
+            "win_rate": 5.28,
+            "top2_rate": 32.14,
+            "top3_rate": 50.51
+          },
+          "motor": {
+            "no": 29,
+            "top2_rate": 37.42,
+            "top3_rate": 51.61
+          },
+          "boat": {
+            "no": 16,
+            "top2_rate": 32.47,
+            "top3_rate": 49.35
+          },
+          "avg_st": 0.11,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "5199 / B1 垂水 悠 徳島/徳島 24歳/54.1kg",
+            "F0 L0 0.11",
+            "5.34 39.13 50.43",
+            "5.28 32.14 50.51",
+            "29 37.42 51.61",
+            "16 32.47 49.35",
+            "",
+            "3",
+            "",
+            "6",
+            "12",
+            "4",
+            "9",
+            "3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "3R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 54.1,
+            "adjust_weight": null,
+            "exhibition_time": 6.78,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.04,
+              "flying": true
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 2,
+          "finish_position": 4
+        }
+      ],
+      "weather": {
+        "air_temp": 9.0,
+        "wind_speed": 2.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 2.0,
+        "weather": "雨"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          4,
+          3,
+          1,
+          6,
+          5,
+          2
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "6"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "2"
+          }
+        ],
+        "winning_technique": "まくり",
+        "payouts": {
+          "3連単": {
+            "combination": "4-3-1",
+            "amount": 6550
+          },
+          "3連複": {
+            "combination": "1=3=4",
+            "amount": 350
+          },
+          "2連単": {
+            "combination": "4-3",
+            "amount": 2840
+          },
+          "2連複": {
+            "combination": "3=4",
+            "amount": 1050
+          },
+          "拡連複": [
+            {
+              "combination": "3=4",
+              "amount": 220
+            },
+            {
+              "combination": "1=4",
+              "amount": 110
+            },
+            {
+              "combination": "1=3",
+              "amount": 150
+            }
+          ],
+          "単勝": {
+            "combination": "4",
+            "amount": 660
+          },
+          "複勝": [
+            {
+              "combination": "4",
+              "amount": 320
+            },
+            {
+              "combination": "3",
+              "amount": 510
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_10",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 11,
+      "racers": [
+        {
+          "no": 1,
+          "name": "林 美憲",
+          "class": "A1",
+          "racer_no": 3743,
+          "weight": 52.2,
+          "national": {
+            "win_rate": 6.05,
+            "top2_rate": 47.52,
+            "top3_rate": 60.99
+          },
+          "local": {
+            "win_rate": 6.31,
+            "top2_rate": 46.69,
+            "top3_rate": 62.81
+          },
+          "motor": {
+            "no": 37,
+            "top2_rate": 40.0,
+            "top3_rate": 52.41
+          },
+          "boat": {
+            "no": 59,
+            "top2_rate": 38.51,
+            "top3_rate": 51.35
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "3743 / A1 林 美憲 徳島/徳島 52歳/52.2kg",
+            "F0 L0 0.15",
+            "6.05 47.52 60.99",
+            "6.31 46.69 62.81",
+            "37 40.00 52.41",
+            "59 38.51 51.35",
+            "",
+            "6",
+            "11",
+            "3",
+            "8",
+            "8",
+            "",
+            "5",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "5R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 52.2,
+            "adjust_weight": null,
+            "exhibition_time": 6.8,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.01,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 2,
+          "finish_position": 2
+        },
+        {
+          "no": 2,
+          "name": "水原 慎",
+          "class": "B1",
+          "racer_no": 4691,
+          "weight": 50.5,
+          "national": {
+            "win_rate": 4.32,
+            "top2_rate": 21.05,
+            "top3_rate": 36.84
+          },
+          "local": {
+            "win_rate": 4.83,
+            "top2_rate": 27.78,
+            "top3_rate": 44.44
+          },
+          "motor": {
+            "no": 34,
+            "top2_rate": 36.3,
+            "top3_rate": 49.32
+          },
+          "boat": {
+            "no": 22,
+            "top2_rate": 31.21,
+            "top3_rate": 47.77
+          },
+          "avg_st": 0.17,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "4691 / B1 水原 慎 徳島/徳島 43歳/50.5kg",
+            "F0 L0 0.17",
+            "4.32 21.05 36.84",
+            "4.83 27.78 44.44",
+            "34 36.30 49.32",
+            "22 31.21 47.77",
+            "",
+            "4",
+            "9",
+            "6",
+            "",
+            "1",
+            "10",
+            "4",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "4R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 50.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.8,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.09,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 3,
+          "finish_position": 5
+        },
+        {
+          "no": 3,
+          "name": "山本 兼士",
+          "class": "B1",
+          "racer_no": 3977,
+          "weight": 53.3,
+          "national": {
+            "win_rate": 4.5,
+            "top2_rate": 18.87,
+            "top3_rate": 45.28
+          },
+          "local": {
+            "win_rate": 4.45,
+            "top2_rate": 16.98,
+            "top3_rate": 37.74
+          },
+          "motor": {
+            "no": 57,
+            "top2_rate": 34.72,
+            "top3_rate": 47.92
+          },
+          "boat": {
+            "no": 52,
+            "top2_rate": 32.21,
+            "top3_rate": 46.31
+          },
+          "avg_st": 0.18,
+          "f_count": 1,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "3977 / B1 山本 兼士 大阪/大阪 49歳/53.3kg",
+            "F1 L0 0.18",
+            "4.50 18.87 45.28",
+            "4.45 16.98 37.74",
+            "57 34.72 47.92",
+            "52 32.21 46.31",
+            "",
+            "2",
+            "",
+            "3",
+            "9",
+            "4",
+            "",
+            "2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 53.3,
+            "adjust_weight": null,
+            "exhibition_time": 6.82,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.01,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 5,
+          "finish_position": 6
+        },
+        {
+          "no": 4,
+          "name": "丸尾 義孝",
+          "class": "A1",
+          "racer_no": 3333,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 6.0,
+            "top2_rate": 45.26,
+            "top3_rate": 65.69
+          },
+          "local": {
+            "win_rate": 6.61,
+            "top2_rate": 48.7,
+            "top3_rate": 70.78
+          },
+          "motor": {
+            "no": 55,
+            "top2_rate": 39.73,
+            "top3_rate": 58.22
+          },
+          "boat": {
+            "no": 64,
+            "top2_rate": 32.67,
+            "top3_rate": 47.33
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "3333 / A1 丸尾 義孝 徳島/徳島 58歳/52.0kg",
+            "F0 L0 0.15",
+            "6.00 45.26 65.69",
+            "6.61 48.70 70.78",
+            "55 39.73 58.22",
+            "64 32.67 47.33",
+            "",
+            "5",
+            "",
+            "4",
+            "12",
+            "6",
+            "10",
+            "1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "1R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.8,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.03,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 4,
+          "finish_position": 3
+        },
+        {
+          "no": 5,
+          "name": "堀本 和也",
+          "class": "A2",
+          "racer_no": 4732,
+          "weight": 54.0,
+          "national": {
+            "win_rate": 6.82,
+            "top2_rate": 50.89,
+            "top3_rate": 74.11
+          },
+          "local": {
+            "win_rate": 6.22,
+            "top2_rate": 43.59,
+            "top3_rate": 63.46
+          },
+          "motor": {
+            "no": 25,
+            "top2_rate": 31.52,
+            "top3_rate": 51.52
+          },
+          "boat": {
+            "no": 70,
+            "top2_rate": 38.0,
+            "top3_rate": 51.33
+          },
+          "avg_st": 0.12,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "4732 / A2 堀本 和也 徳島/徳島 37歳/54.0kg",
+            "F0 L0 0.12",
+            "6.82 50.89 74.11",
+            "6.22 43.59 63.46",
+            "25 31.52 51.52",
+            "70 38.00 51.33",
+            "",
+            "3",
+            "10",
+            "8",
+            "12",
+            "3",
+            "",
+            "6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 54.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.82,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.0,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 6,
+          "finish_position": 1
+        },
+        {
+          "no": 6,
+          "name": "石井 伸長",
+          "class": "B1",
+          "racer_no": 5339,
+          "weight": 50.0,
+          "national": {
+            "win_rate": 5.2,
+            "top2_rate": 36.78,
+            "top3_rate": 50.57
+          },
+          "local": {
+            "win_rate": 2.94,
+            "top2_rate": 6.25,
+            "top3_rate": 15.63
+          },
+          "motor": {
+            "no": 31,
+            "top2_rate": 30.52,
+            "top3_rate": 48.05
+          },
+          "boat": {
+            "no": 79,
+            "top2_rate": 34.81,
+            "top3_rate": 52.53
+          },
+          "avg_st": 0.18,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "5339 / B1 石井 伸長 香川/愛媛 26歳/50.0kg",
+            "F0 L0 0.18",
+            "5.20 36.78 50.57",
+            "2.94 6.25 15.63",
+            "31 30.52 48.05",
+            "79 34.81 52.53",
+            "",
+            "6",
+            "10",
+            "3",
+            "",
+            "7",
+            "",
+            "3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "3R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 50.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.75,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.06,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 1,
+          "finish_position": 4
+        }
+      ],
+      "weather": {
+        "air_temp": 9.0,
+        "wind_speed": 2.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 2.0,
+        "weather": "雨"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          5,
+          1,
+          4,
+          6,
+          2,
+          3
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "6"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "3"
+          }
+        ],
+        "winning_technique": "まくり差し",
+        "payouts": {
+          "3連単": {
+            "combination": "5-1-4",
+            "amount": 4510
+          },
+          "3連複": {
+            "combination": "1=4=5",
+            "amount": 360
+          },
+          "2連単": {
+            "combination": "5-1",
+            "amount": 1860
+          },
+          "2連複": {
+            "combination": "1=5",
+            "amount": 430
+          },
+          "拡連複": [
+            {
+              "combination": "1=5",
+              "amount": 160
+            },
+            {
+              "combination": "4=5",
+              "amount": 290
+            },
+            {
+              "combination": "1=4",
+              "amount": 120
+            }
+          ],
+          "単勝": {
+            "combination": "5",
+            "amount": 560
+          },
+          "複勝": [
+            {
+              "combination": "5",
+              "amount": 240
+            },
+            {
+              "combination": "1",
+              "amount": 130
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_11",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "race_no": 12,
+      "racers": [
+        {
+          "no": 1,
+          "name": "山田 祐也",
+          "class": "A1",
+          "racer_no": 4757,
+          "weight": 52.1,
+          "national": {
+            "win_rate": 6.64,
+            "top2_rate": 45.93,
+            "top3_rate": 61.48
+          },
+          "local": {
+            "win_rate": 7.25,
+            "top2_rate": 57.14,
+            "top3_rate": 73.29
+          },
+          "motor": {
+            "no": 17,
+            "top2_rate": 33.12,
+            "top3_rate": 56.49
+          },
+          "boat": {
+            "no": 66,
+            "top2_rate": 34.93,
+            "top3_rate": 54.79
+          },
+          "avg_st": 0.15,
+          "f_count": 1,
+          "l_count": 0,
+          "_raw_cells": [
+            "１",
+            "",
+            "4757 / A1 山田 祐也 徳島/高知 37歳/52.1kg",
+            "F1 L0 0.15",
+            "6.64 45.93 61.48",
+            "7.25 57.14 73.29",
+            "17 33.12 56.49",
+            "66 34.93 54.79",
+            "",
+            "7",
+            "12",
+            "4",
+            "",
+            "5",
+            "11",
+            "6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "6R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 1,
+            "weight": 52.1,
+            "adjust_weight": null,
+            "exhibition_time": 6.79,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 1,
+              "st": 0.02,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 1,
+          "local_win_rate_rank": 1,
+          "motor_top2_rate_rank": 3,
+          "exhibition_time_rank": 2,
+          "finish_position": 1
+        },
+        {
+          "no": 2,
+          "name": "市橋 卓士",
+          "class": "A1",
+          "racer_no": 4063,
+          "weight": 52.7,
+          "national": {
+            "win_rate": 6.33,
+            "top2_rate": 44.93,
+            "top3_rate": 61.59
+          },
+          "local": {
+            "win_rate": 6.47,
+            "top2_rate": 43.66,
+            "top3_rate": 64.08
+          },
+          "motor": {
+            "no": 30,
+            "top2_rate": 41.26,
+            "top3_rate": 55.24
+          },
+          "boat": {
+            "no": 78,
+            "top2_rate": 36.43,
+            "top3_rate": 47.86
+          },
+          "avg_st": 0.14,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "２",
+            "",
+            "4063 / A1 市橋 卓士 徳島/徳島 47歳/52.7kg",
+            "F0 L0 0.14",
+            "6.33 44.93 61.59",
+            "6.47 43.66 64.08",
+            "30 41.26 55.24",
+            "78 36.43 47.86",
+            "",
+            "10",
+            "",
+            "2",
+            "11",
+            "1",
+            "9",
+            "7",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "7R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 2,
+            "weight": 52.7,
+            "adjust_weight": null,
+            "exhibition_time": 6.78,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 2,
+              "st": 0.13,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 3,
+          "local_win_rate_rank": 2,
+          "motor_top2_rate_rank": 1,
+          "exhibition_time_rank": 1,
+          "finish_position": 2
+        },
+        {
+          "no": 3,
+          "name": "藤山 湧太",
+          "class": "B2",
+          "racer_no": 5403,
+          "weight": 51.0,
+          "national": {
+            "win_rate": 3.18,
+            "top2_rate": 8.22,
+            "top3_rate": 20.55
+          },
+          "local": {
+            "win_rate": 2.55,
+            "top2_rate": 5.81,
+            "top3_rate": 12.79
+          },
+          "motor": {
+            "no": 80,
+            "top2_rate": 32.7,
+            "top3_rate": 48.43
+          },
+          "boat": {
+            "no": 58,
+            "top2_rate": 37.25,
+            "top3_rate": 53.59
+          },
+          "avg_st": 0.2,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "３",
+            "",
+            "5403 / B2 藤山 湧太 徳島/徳島 23歳/51.0kg",
+            "F0 L0 0.20",
+            "3.18 8.22 20.55",
+            "2.55 5.81 12.79",
+            "80 32.70 48.43",
+            "58 37.25 53.59",
+            "",
+            "7",
+            "",
+            "4",
+            "8",
+            "6",
+            "",
+            "5",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "5R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 3,
+            "weight": 51.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.84,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 3,
+              "st": 0.11,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 6,
+          "local_win_rate_rank": 6,
+          "motor_top2_rate_rank": 5,
+          "exhibition_time_rank": 4,
+          "finish_position": 4
+        },
+        {
+          "no": 4,
+          "name": "松尾 祭",
+          "class": "A2",
+          "racer_no": 4452,
+          "weight": 52.2,
+          "national": {
+            "win_rate": 5.75,
+            "top2_rate": 38.24,
+            "top3_rate": 57.35
+          },
+          "local": {
+            "win_rate": 6.02,
+            "top2_rate": 38.89,
+            "top3_rate": 53.7
+          },
+          "motor": {
+            "no": 24,
+            "top2_rate": 34.9,
+            "top3_rate": 50.34
+          },
+          "boat": {
+            "no": 51,
+            "top2_rate": 42.07,
+            "top3_rate": 59.31
+          },
+          "avg_st": 0.17,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "４",
+            "",
+            "4452 / A2 松尾 祭 香川/愛媛 39歳/52.2kg",
+            "F0 L0 0.17",
+            "5.75 38.24 57.35",
+            "6.02 38.89 53.70",
+            "24 34.90 50.34",
+            "51 42.07 59.31",
+            "",
+            "7",
+            "11",
+            "5",
+            "10",
+            "8",
+            "",
+            "3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "3R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 4,
+            "weight": 52.2,
+            "adjust_weight": null,
+            "exhibition_time": 6.85,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 4,
+              "st": 0.09,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 4,
+          "local_win_rate_rank": 4,
+          "motor_top2_rate_rank": 2,
+          "exhibition_time_rank": 5,
+          "finish_position": 3
+        },
+        {
+          "no": 5,
+          "name": "葛原 大陽",
+          "class": "A2",
+          "racer_no": 4596,
+          "weight": 52.0,
+          "national": {
+            "win_rate": 6.64,
+            "top2_rate": 47.66,
+            "top3_rate": 73.83
+          },
+          "local": {
+            "win_rate": 6.3,
+            "top2_rate": 46.59,
+            "top3_rate": 64.2
+          },
+          "motor": {
+            "no": 61,
+            "top2_rate": 31.65,
+            "top3_rate": 51.27
+          },
+          "boat": {
+            "no": 65,
+            "top2_rate": 35.37,
+            "top3_rate": 55.1
+          },
+          "avg_st": 0.15,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "５",
+            "",
+            "4596 / A2 葛原 大陽 徳島/徳島 43歳/52.0kg",
+            "F0 L0 0.15",
+            "6.64 47.66 73.83",
+            "6.30 46.59 64.20",
+            "61 31.65 51.27",
+            "65 35.37 55.10",
+            "",
+            "5",
+            "10",
+            "3",
+            "12",
+            "4",
+            "",
+            "4",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "4R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 5,
+            "weight": 52.0,
+            "adjust_weight": null,
+            "exhibition_time": 6.82,
+            "tilt": 0.0,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 5,
+              "st": 0.07,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 2,
+          "local_win_rate_rank": 3,
+          "motor_top2_rate_rank": 6,
+          "exhibition_time_rank": 3,
+          "finish_position": 5
+        },
+        {
+          "no": 6,
+          "name": "金子 龍斗",
+          "class": "B1",
+          "racer_no": 5329,
+          "weight": 49.5,
+          "national": {
+            "win_rate": 5.38,
+            "top2_rate": 35.78,
+            "top3_rate": 55.05
+          },
+          "local": {
+            "win_rate": 4.75,
+            "top2_rate": 20.0,
+            "top3_rate": 50.0
+          },
+          "motor": {
+            "no": 70,
+            "top2_rate": 33.09,
+            "top3_rate": 48.2
+          },
+          "boat": {
+            "no": 53,
+            "top2_rate": 45.26,
+            "top3_rate": 60.58
+          },
+          "avg_st": 0.16,
+          "f_count": 0,
+          "l_count": 0,
+          "_raw_cells": [
+            "６",
+            "",
+            "5329 / B1 金子 龍斗 兵庫/兵庫 23歳/49.5kg",
+            "F0 L0 0.16",
+            "5.38 35.78 55.05",
+            "4.75 20.00 50.00",
+            "70 33.09 48.20",
+            "53 45.26 60.58",
+            "",
+            "5",
+            "9",
+            "8",
+            "",
+            "5",
+            "",
+            "2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "2R"
+          ],
+          "_source": "boatrace_official_racelist",
+          "preview": {
+            "boat_no": 6,
+            "weight": 49.5,
+            "adjust_weight": null,
+            "exhibition_time": 6.93,
+            "tilt": -0.5,
+            "propeller_changed": false,
+            "parts_exchange": [],
+            "start_exhibition": {
+              "course": 6,
+              "st": 0.03,
+              "flying": false
+            },
+            "original_exhibition": {
+              "one_lap": null,
+              "turn": null,
+              "straight": null,
+              "half_lap": null,
+              "source": null
+            }
+          },
+          "national_win_rate_rank": 5,
+          "local_win_rate_rank": 5,
+          "motor_top2_rate_rank": 4,
+          "exhibition_time_rank": 6,
+          "finish_position": 6
+        }
+      ],
+      "weather": {
+        "air_temp": 9.0,
+        "wind_speed": 1.0,
+        "wind_direction": null,
+        "water_temp": 13.0,
+        "wave_height": 1.0,
+        "weather": "雨"
+      },
+      "result": {
+        "status": "available",
+        "finish_order": [
+          1,
+          2,
+          4,
+          3,
+          5,
+          6
+        ],
+        "_raw_finish_rows": [
+          {
+            "finish_text": "１",
+            "boat_text": "1"
+          },
+          {
+            "finish_text": "２",
+            "boat_text": "2"
+          },
+          {
+            "finish_text": "３",
+            "boat_text": "4"
+          },
+          {
+            "finish_text": "４",
+            "boat_text": "3"
+          },
+          {
+            "finish_text": "５",
+            "boat_text": "5"
+          },
+          {
+            "finish_text": "６",
+            "boat_text": "6"
+          }
+        ],
+        "winning_technique": "逃げ",
+        "payouts": {
+          "3連単": {
+            "combination": "1-2-4",
+            "amount": 570
+          },
+          "3連複": {
+            "combination": "1=2=4",
+            "amount": 380
+          },
+          "2連単": {
+            "combination": "1-2",
+            "amount": 210
+          },
+          "2連複": {
+            "combination": "1=2",
+            "amount": 120
+          },
+          "拡連複": [
+            {
+              "combination": "1=2",
+              "amount": 120
+            },
+            {
+              "combination": "1=4",
+              "amount": 200
+            },
+            {
+              "combination": "2=4",
+              "amount": 260
+            }
+          ],
+          "単勝": {
+            "combination": "1",
+            "amount": 110
+          },
+          "複勝": [
+            {
+              "combination": "1",
+              "amount": 100
+            },
+            {
+              "combination": "2",
+              "amount": 140
+            }
+          ]
+        }
+      },
+      "race_id": "20261231_14_12",
+      "tide": {
+        "date": "2026/12/31",
+        "high_tides": [
+          {
+            "time": "11:29",
+            "level_cm": 131.0
+          }
+        ],
+        "low_tides": [
+          {
+            "time": "4:52",
+            "level_cm": 55.0
+          },
+          {
+            "time": "18:26",
+            "level_cm": 60.0
+          }
+        ],
+        "source": "JMA",
+        "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2026&ys=2026&me=12&ms=12&ds=24&de=31&LV=DL&S_HILO=on",
+        "station_code": "KM",
+        "retrieved_at": "2026-12-31T21:19:18",
+        "mapping": {
+          "stadium": "鳴門",
+          "station_name": "小松島",
+          "confidence": "medium"
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-31T21:20:45",
+  "data_contract": {
+    "stable": "race_card",
+    "realtime": "before_info",
+    "optional": "original_exhibition"
+  }
+}
