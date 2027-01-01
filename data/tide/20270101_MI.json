@@ -1,0 +1,32 @@
+{
+  "date": "2027/01/01",
+  "high_tides": [
+    {
+      "time": "0:20",
+      "level_cm": 71.0
+    },
+    {
+      "time": "12:00",
+      "level_cm": 96.0
+    }
+  ],
+  "low_tides": [
+    {
+      "time": "5:24",
+      "level_cm": 49.0
+    },
+    {
+      "time": "19:43",
+      "level_cm": 29.0
+    }
+  ],
+  "source": "JMA",
+  "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=MI&ye=2027&ys=2027&me=1&ms=1&ds=1&de=8&LV=DL&S_HILO=on",
+  "station_code": "MI",
+  "retrieved_at": "2027-01-01T21:39:04",
+  "mapping": {
+    "stadium": "浜名湖",
+    "station_name": "舞阪",
+    "confidence": "high"
+  }
+}

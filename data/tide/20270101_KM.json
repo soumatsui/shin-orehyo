@@ -1,0 +1,32 @@
+{
+  "date": "2027/01/01",
+  "high_tides": [
+    {
+      "time": "0:34",
+      "level_cm": 100.0
+    },
+    {
+      "time": "12:11",
+      "level_cm": 128.0
+    }
+  ],
+  "low_tides": [
+    {
+      "time": "5:35",
+      "level_cm": 75.0
+    },
+    {
+      "time": "19:52",
+      "level_cm": 50.0
+    }
+  ],
+  "source": "JMA",
+  "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=KM&ye=2027&ys=2027&me=1&ms=1&ds=1&de=8&LV=DL&S_HILO=on",
+  "station_code": "KM",
+  "retrieved_at": "2027-01-01T21:40:30",
+  "mapping": {
+    "stadium": "鳴門",
+    "station_name": "小松島",
+    "confidence": "medium"
+  }
+}

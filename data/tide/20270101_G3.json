@@ -1,0 +1,32 @@
+{
+  "date": "2027/01/01",
+  "high_tides": [
+    {
+      "time": "0:15",
+      "level_cm": 141.0
+    },
+    {
+      "time": "11:50",
+      "level_cm": 171.0
+    }
+  ],
+  "low_tides": [
+    {
+      "time": "5:35",
+      "level_cm": 90.0
+    },
+    {
+      "time": "19:26",
+      "level_cm": 63.0
+    }
+  ],
+  "source": "JMA",
+  "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=G3&ye=2027&ys=2027&me=1&ms=1&ds=1&de=8&LV=DL&S_HILO=on",
+  "station_code": "G3",
+  "retrieved_at": "2027-01-01T21:40:28",
+  "mapping": {
+    "stadium": "津",
+    "station_name": "四日市港",
+    "confidence": "medium"
+  }
+}

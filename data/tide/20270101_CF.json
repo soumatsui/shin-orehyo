@@ -1,0 +1,32 @@
+{
+  "date": "2027/01/01",
+  "high_tides": [
+    {
+      "time": "3:24",
+      "level_cm": 254.0
+    },
+    {
+      "time": "15:17",
+      "level_cm": 274.0
+    }
+  ],
+  "low_tides": [
+    {
+      "time": "9:14",
+      "level_cm": 147.0
+    },
+    {
+      "time": "22:24",
+      "level_cm": 100.0
+    }
+  ],
+  "source": "JMA",
+  "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=CF&ye=2027&ys=2027&me=1&ms=1&ds=1&de=8&LV=DL&S_HILO=on",
+  "station_code": "CF",
+  "retrieved_at": "2027-01-01T21:43:21",
+  "mapping": {
+    "stadium": "下関",
+    "station_name": "長府",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2027/01/01",
+  "high_tides": [
+    {
+      "time": "3:17",
+      "level_cm": 215.0
+    },
+    {
+      "time": "15:02",
+      "level_cm": 235.0
+    }
+  ],
+  "low_tides": [
+    {
+      "time": "8:55",
+      "level_cm": 131.0
+    },
+    {
+      "time": "22:09",
+      "level_cm": 84.0
+    }
+  ],
+  "source": "JMA",
+  "source_url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?stn=QA&ye=2027&ys=2027&me=1&ms=1&ds=1&de=8&LV=DL&S_HILO=on",
+  "station_code": "QA",
+  "retrieved_at": "2027-01-01T21:43:20",
+  "mapping": {
+    "stadium": "徳山",
+    "station_name": "徳山",
+    "confidence": "high"
+  }
+}
